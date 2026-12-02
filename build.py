@@ -285,7 +285,7 @@ def footer(cfg):
       <a href="/information-security">Information Security</a>
       <a href="/ai-compliance">AI Compliance</a>
       <a href="/ethical-principles">Ethical Principles</a>
-      <a href="https://forms.gle/JrK2AE6NTsGzUvWe8">Newsletter</a>
+      <a href="https://causalmap.eo.page/newsletter">Newsletter</a>
     </div>
     <div class="footer-social">
       <a href="https://www.linkedin.com/company/causalmap">LinkedIn</a>

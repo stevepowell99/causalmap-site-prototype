@@ -85,7 +85,8 @@ We use the following sub-processors to operate Causal Map. They may handle perso
 | Lyceum | AI inference for Rubicon, in testing (DeepSeek V4.1 Flash, GLM 5.3 Flash) | EU: Paris (Scaleway) and Finland (OVHcloud) | Prompts and outputs deleted after each request, except where needed for abuse detection or security; metadata (timestamps, token counts, model IDs) kept 30 days |
 | Railway | PDF text extraction | Railway infrastructure | None; files discarded |
 | Netlify | Static webapp hosting | Netlify infrastructure | Static assets only |
-| Loops.so | Email marketing and welcome flow | Loops infrastructure | Loops policy |
+| Loops.so | Welcome and product emails for app users | Loops infrastructure | Loops policy |
+| EmailOctopus | The Causal Map newsletter, for people who sign up to it | AWS in the EU, mainly Ireland; a few of [EmailOctopus's own sub-processors](https://emailoctopus.com/legal/subprocessors) are in the US | EmailOctopus policy |
 | Lemon Squeezy | Subscriptions, checkout, customer portal | Lemon Squeezy infrastructure | Lemon Squeezy policy |
 | Slack | Admin support notifications via webhook | Slack infrastructure | Slack policy |
 

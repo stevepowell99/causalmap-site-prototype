@@ -21,4 +21,4 @@ Following our half-day workshop on Wednesday, today we were very pleased to deli
 - [BathSDR](http://bathsdr.org/), the home of the [QuIP](https://bathsdr.org/about-the-quip/)
 - Some information about [QualiaInterviews](https://qualiainterviews.com/) (formerly StorySurvey)
 - [Sign up](https://docs.google.com/forms/d/e/1FAIpQLSfNqtic4f1kPQBW3BH7hQf6aEuUa9TmGsYbHz3SIEHxTfN_-g/viewform) for news updates about QualiaInterviews
-- [Sign up](https://docs.google.com/forms/d/e/1FAIpQLSenw-0xaNccM2L8ujkw7rL7JhYtpamqS9LW8TIps3LOG6GyaA/viewform) for news updates about Causal Map
+- [Sign up](https://causalmap.eo.page/newsletter) for news updates about Causal Map

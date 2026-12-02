@@ -34,7 +34,7 @@ You can book a call directly with Steve to discuss your project, ask questions, 
 
 **WhatsApp** — Join our [WhatsApp support group](https://chat.whatsapp.com/KwWn0lfpHuR0qJKtkuGZUA) to ask questions and swap tips with other users.
 
-**Email newsletter** — News, case studies, app tips, and events from the Causal Map world: [sign up](https://forms.gle/JrK2AE6NTsGzUvWe8).
+**Email newsletter** — News, case studies, app tips, and events from the Causal Map world: [sign up](https://causalmap.eo.page/newsletter).
 
 **LinkedIn newsletters** — [Causal mapping, evaluation, AI](https://www.linkedin.com/newsletters/causal-mapping-evaluation-ai-7201488452201185280/): thought pieces from our work on causal mapping in evaluation, with a dash of AI. [Causal Map Highlights](https://www.linkedin.com/newsletters/causal-map-highlights-7424893889058361345/): stories built from narrative data with the app. Both weekly.
 

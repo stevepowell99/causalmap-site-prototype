@@ -70,6 +70,6 @@ sections:
           interrogate the data to create helpful visualisations.
   - type: cta-banner
     text: Sign up for our newsletter
-    url: https://forms.gle/JrK2AE6NTsGzUvWe8
+    url: https://causalmap.eo.page/newsletter
     button_text: Subscribe
 ---
