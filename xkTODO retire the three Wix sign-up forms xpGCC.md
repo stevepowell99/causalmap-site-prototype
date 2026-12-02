@@ -2,6 +2,11 @@
 
 Owner: Gabriele. Raised 15 August 2026 as "consolidate the newsletter sign-up forms across the three sites". The site edits are done; what remains is closing the Wix forms themselves.
 
+**Since 2 December 2026 the Causal Map newsletter sign-up is the EmailOctopus page [causalmap.eo.page/newsletter](https://causalmap.eo.page/newsletter)**, and causalmap.app links only to that. The Google form below is now to be closed too:
+
+- It and its responses sheet belong to Gabriele's personal Google account, so only she can set it to "not accepting responses" or move it to hello@. Its responses up to 2 December 2026 are in EmailOctopus.
+- The Garden's About page (`19aCMgarden/content/990 Finally/1140 About ((about)).md`) still links to it; point that at the EmailOctopus page.
+
 ## Done, 17 August 2026
 
 Gabriele confirmed in `gabi-steve-claude1` that the Google form is the one we keep for Causal Map news. She also confirmed only two pages still pointed at Wix. Both now point at `https://docs.google.com/forms/d/e/1FAIpQLSenw-0xaNccM2L8ujkw7rL7JhYtpamqS9LW8TIps3LOG6GyaA/viewform`, which is the same form as the `forms.gle/JrK2AE6NTsGzUvWe8` short link already used on `/contact` and the home page.
