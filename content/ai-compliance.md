@@ -40,8 +40,9 @@ Project data is stored in London (Supabase, AWS eu-west-2), whichever AI region 
 - <span class="hl hl-green">Data is not used to train models.</span>
 - <span class="hl hl-yellow">Zero long-term retention: a maximum of 24 hours in-memory cache</span>, and prompt logging for abuse monitoring can be turned off under invoiced billing.
 
-**Optional providers, Global projects only:**
+**Further providers, Global projects only:**
 
+- **TensorX (Qwen4 35B)**: an open-weights model, used for AI coding only, served by TensorX Ltd (Ireland) from Dublin and Helsinki. TensorX's terms say prompts and outputs are held in memory for the request only and never used for training.
 - **Dashscope (Alibaba Qwen)**: Qwen Flash, Plus or Max, served from Singapore or the US. Alibaba does not retain data; processing is in-memory only.
 - **OpenAI (GPT)**: used only when chosen as the model for AI coding. OpenAI's own retention policy applies.
 
