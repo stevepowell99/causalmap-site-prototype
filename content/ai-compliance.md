@@ -40,9 +40,13 @@ Project data is stored in London (Supabase, AWS eu-west-2), whichever AI region 
 - <span class="hl hl-green">Data is not used to train models.</span>
 - <span class="hl hl-yellow">Zero long-term retention: a maximum of 24 hours in-memory cache</span>, and prompt logging for abuse monitoring can be turned off under invoiced billing.
 
+**TensorX** (Qwen4 35B, an open-weights model, for AI coding only):
+
+- Served by TensorX Ltd (Ireland) from Dublin and Helsinki, so it is offered on Europe projects as well as Global ones. On a Europe project it is used only when the user chooses it as the coding model; Gemini stays the default there.
+- Under TensorX's data processing agreement, prompts and outputs are not stored, logged or written to disk, and are never used for training.
+
 **Further providers, Global projects only:**
 
-- **TensorX (Qwen4 35B)**: an open-weights model, used for AI coding only, served by TensorX Ltd (Ireland) from Dublin and Helsinki. Under TensorX's data processing agreement, prompts and outputs are not stored, logged or written to disk, and are never used for training.
 - **Dashscope (Alibaba Qwen)**: Qwen Flash, Plus or Max, served from Singapore or the US. Alibaba does not retain data; processing is in-memory only.
 - **OpenAI (GPT)**: used only when chosen as the model for AI coding. OpenAI's own retention policy applies.
 
