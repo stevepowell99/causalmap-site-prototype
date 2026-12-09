@@ -82,7 +82,7 @@ We use the following sub-processors to operate Causal Map. They may handle perso
 | Google Cloud Functions | AI routing (`start_run`, `process_chunk`) | <!-- cm4:cloud-functions-location --> | None; audit logs only |
 | Dashscope (Alibaba) | Optional AI inference (Qwen), <!-- cm4:ai-regions-offering:Alibaba --> | Singapore or US | None (in-memory) |
 | OpenAI | Optional AI inference (GPT), <!-- cm4:ai-regions-offering:OpenAI --> | OpenAI infrastructure | OpenAI policy |
-| TensorX | AI coding with open-weights models (Qwen4), on Global projects only | EU: Dublin (Digital Realty) and Helsinki (Verda); API traffic passes G-Core's network in the EU | Prompts and outputs held in memory for the request only, per TensorX's terms; usage metadata (such as token counts) kept up to 12 months |
+| TensorX | AI coding with open-weights models (Qwen4), on Global projects only | EU: Dublin (Digital Realty) and Helsinki (Verda); API traffic passes G-Core's network in the EU | None for prompts and outputs: not stored, logged or written to disk (DPA clause 2.2.3); usage metadata (such as token counts) kept up to 12 months |
 | Lyceum | AI inference for Rubicon, in testing (DeepSeek V4.1 Flash, GLM 5.3 Flash) | EU: Paris (Scaleway) and Finland (OVHcloud) | Prompts and outputs deleted after each request, except where needed for abuse detection or security; metadata (timestamps, token counts, model IDs) kept 30 days |
 | Railway | PDF text extraction | Railway infrastructure | None; files discarded |
 | Netlify | Static webapp hosting | Netlify infrastructure | Static assets only |

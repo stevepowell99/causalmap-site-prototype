@@ -42,7 +42,7 @@ Project data is stored in London (Supabase, AWS eu-west-2), whichever AI region 
 
 **Further providers, Global projects only:**
 
-- **TensorX (Qwen4 35B)**: an open-weights model, used for AI coding only, served by TensorX Ltd (Ireland) from Dublin and Helsinki. TensorX's terms say prompts and outputs are held in memory for the request only and never used for training.
+- **TensorX (Qwen4 35B)**: an open-weights model, used for AI coding only, served by TensorX Ltd (Ireland) from Dublin and Helsinki. Under TensorX's data processing agreement, prompts and outputs are not stored, logged or written to disk, and are never used for training.
 - **Dashscope (Alibaba Qwen)**: Qwen Flash, Plus or Max, served from Singapore or the US. Alibaba does not retain data; processing is in-memory only.
 - **OpenAI (GPT)**: used only when chosen as the model for AI coding. OpenAI's own retention policy applies.
 
