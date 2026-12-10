@@ -12,6 +12,7 @@ import json
 import os
 import re
 import urllib.request
+from datetime import date
 from pathlib import Path
 
 import sitegen
@@ -59,54 +60,61 @@ def render_tag_chips(tags):
     return (f'<section class="tag-chips-section"><div class="container">'
             f'<div class="tag-chips">{chips}</div></div></section>')
 
-def render_tag_index(tag, member_pages):
-    """A listing page for one tag, reusing the search-result card styling.
+def event_card(page, label, data_end=None):
+    """One event as a search-result card; data_end lets the events page hide it once it has passed."""
+    desc = normalize_whitespace(page.get("description", ""))
+    attr = f' data-event-end="{html_lib.escape(data_end)}"' if data_end else ""
+    return (
+        f'<article class="search-result-card"{attr}>'
+        f'<h2><a href="{page["_path"]}">{html_lib.escape(page.get("title", "Untitled"))}</a></h2>'
+        + (f'<p class="search-result-desc">{html_lib.escape(label)}</p>' if label else "")
+        + (f'<p class="search-result-snippet">{html_lib.escape(desc)}</p>' if desc else "")
+        + "</article>"
+    )
 
-    Cards are grouped under a heading per year. member_pages is expected to
-    already be sorted by date descending, so years come out newest-first and
-    each year's own cards stay in that same order.
-    """
-    intro = "Talks, workshops, posters and webinars where we have presented Causal Map and causal mapping."
+def cards_by_year(pages, heading="h2"):
+    """Cards grouped under a heading per year. pages is expected to be sorted
+    by date descending, so years come out newest-first."""
     groups = []  # list of (year_label, cards_html)
     current_year = None
     cards = ""
-    for p in member_pages:
+    for p in pages:
         year = str(p.get("date") or "").split("-")[0] or "Undated"
         if year != current_year:
             if cards:
                 groups.append((current_year, cards))
             current_year = year
             cards = ""
-        label = event_date_label(p.get("date"))
-        desc = normalize_whitespace(p.get("description", ""))
-        cards += (
-            '<article class="search-result-card">'
-            f'<h2><a href="{p["_path"]}">{html_lib.escape(p.get("title", "Untitled"))}</a></h2>'
-            + (f'<p class="search-result-desc">{html_lib.escape(label)}</p>' if label else "")
-            + (f'<p class="search-result-snippet">{html_lib.escape(desc)}</p>' if desc else "")
-            + "</article>"
-        )
+        cards += event_card(p, event_date_label(p.get("date")))
     if cards:
         groups.append((current_year, cards))
-
-    groups_html = "".join(
-        f'<h2 class="tag-year-heading">{html_lib.escape(year)}</h2>'
+    return "".join(
+        f'<{heading} class="tag-year-heading">{html_lib.escape(year)}</{heading}>'
         f'<div class="search-results">{cards}</div>'
         for year, cards in groups
     )
+
+def listing_page(title, intro, body_html):
     return (
         '<section class="hero-light"><div class="container">'
-        f'<h1>{html_lib.escape(tag_display(tag))}</h1>'
+        f'<h1>{html_lib.escape(title)}</h1>'
         f'<div class="hero-sub">{md(intro)}</div>'
         "</div></section>"
         '<section class="search-section"><div class="container">'
-        f'{groups_html}'
+        f'{body_html}'
         "</div></section>"
     )
 
+def render_tag_index(tag, member_pages):
+    """A listing page for one tag, reusing the search-result card styling."""
+    intro = "Talks, workshops, posters and webinars where we have presented Causal Map and causal mapping."
+    return listing_page(tag_display(tag), intro, cards_by_year(member_pages))
+
 def add_tag_pages(pages, cfg):
     """Add tag chips to each tagged page, and a listing page per tag,
-    e.g. /events/tags/academic-presentations."""
+    e.g. /events/tags/academic-presentations. An event still to come is left
+    off the listing, which lists what we have presented; /events shows it."""
+    today = date.today().isoformat()
     tag_members = {}
     for page in pages:
         if page.get("redirect"):
@@ -120,7 +128,8 @@ def add_tag_pages(pages, cfg):
 
     # Synthetic tag index pages, e.g. /events/tags/academic-presentations
     for slug, info in sorted(tag_members.items()):
-        members = sorted(info["pages"], key=lambda p: str(p.get("date") or ""), reverse=True)
+        held = [p for p in info["pages"] if not (is_event_page(p) and is_upcoming(p, today))]
+        members = sorted(held, key=lambda p: str(p.get("date") or ""), reverse=True)
         pages.append({
             "title": tag_display(info["label"]),
             "path": f"{TAG_INDEX_BASE}/{slug}",
@@ -128,6 +137,82 @@ def add_tag_pages(pages, cfg):
             "description": f"Causal Map talks, workshops and webinars tagged {tag_display(info['label']).lower()}.",
             "_content_html": render_tag_index(info["label"], members),
         })
+
+
+# ---- Events: /events lists the dated pages in content/events/, upcoming first ----
+#
+# An event page is upcoming until its date_end (or its date, for a one-day event) has passed. The build
+# sorts each page into Upcoming or Past on the day it runs, and a few lines of script on the page hide
+# an upcoming card once its day has gone, so a past event never shows as upcoming between builds.
+
+EVENTS_PATH = "/events"
+NEWSLETTER_URL = "https://causalmap.eo.page/newsletter"
+
+def is_event_page(page):
+    path = str(page.get("_path") or "")
+    return (path.startswith(EVENTS_PATH + "/") and not path.startswith(TAG_INDEX_BASE)
+            and not page.get("redirect") and bool(page.get("date")))
+
+def event_end(page):
+    return str(page.get("date_end") or page.get("date"))
+
+def is_upcoming(page, today):
+    return event_end(page) >= today
+
+def _as_date(value):
+    try:
+        return date.fromisoformat(str(value)[:10])
+    except ValueError:
+        return None
+
+def event_day_label(page):
+    """'2027-01-26' -> '26 January 2027'; with date_end '2027-01-27' -> '26 and 27 January 2027'."""
+    start, end = _as_date(page.get("date")), _as_date(page.get("date_end"))
+    if not start:
+        return event_date_label(page.get("date"))
+    month = lambda d: _TAG_MONTHS[d.month - 1]
+    if not end or end == start:
+        return f"{start.day} {month(start)} {start.year}"
+    joiner = "and" if (end - start).days == 1 else "to"
+    if (start.year, start.month) == (end.year, end.month):
+        return f"{start.day} {joiner} {end.day} {month(start)} {start.year}"
+    start_year = f" {start.year}" if start.year != end.year else ""
+    return f"{start.day} {month(start)}{start_year} to {end.day} {month(end)} {end.year}"
+
+_HIDE_PASSED = """<script>
+(function () {
+  var today = new Date().toISOString().slice(0, 10);
+  document.querySelectorAll("[data-event-end]").forEach(function (card) {
+    if (card.getAttribute("data-event-end") < today) card.remove();
+  });
+})();
+</script>"""
+
+def add_events_page(pages, cfg):
+    today = date.today().isoformat()
+    events = [p for p in pages if is_event_page(p)]
+    upcoming = sorted((p for p in events if is_upcoming(p, today)), key=lambda p: str(p["date"]))
+    past = sorted((p for p in events if not is_upcoming(p, today)), key=lambda p: str(p["date"]), reverse=True)
+    upcoming_cards = "".join(event_card(p, event_day_label(p), data_end=event_end(p)) for p in upcoming)
+    body = (
+        '<h2 class="events-heading">Upcoming</h2>'
+        + (f'<div class="search-results">{upcoming_cards}</div>' if upcoming_cards else "")
+        + '<div class="events-note">'
+        + md(f"We list talks, webinars and sessions here once their dates are fixed. "
+             f"To hear about new ones, subscribe to [our newsletter]({NEWSLETTER_URL}).")
+        + "</div>"
+        + '<h2 class="events-heading">Past</h2>'
+        + cards_by_year(past, heading="h3")
+        + _HIDE_PASSED
+    )
+    pages.append({
+        "title": "Events",
+        "path": EVENTS_PATH,
+        "_path": EVENTS_PATH,
+        "description": "Upcoming Causal Map talks, webinars and sessions, and write-ups of past ones.",
+        "_content_html": listing_page(
+            "Events", "Upcoming talks, webinars and sessions, and write-ups of those we have already given.", body),
+    })
 
 
 # ---- Facts about the Causal Map app, from the app's own code ----
@@ -271,6 +356,7 @@ def fill_cm4_facts(pages, cfg):
 
 def extend_pages(pages, cfg):
     fill_cm4_facts(pages, cfg)
+    add_events_page(pages, cfg)
     add_tag_pages(pages, cfg)
 
 
@@ -331,6 +417,9 @@ CSS = {
 .tag-year-heading:first-child {
   margin-top: 0;
 }
+.events-heading { font-size: 1.6rem; font-weight: 700; color: var(--cm-ink); margin: 3rem 0 1.25rem; }
+.events-heading:first-child { margin-top: 0; }
+.events-note { color: #666; margin: 1.25rem 0 0; }
 """,
     'prose_lists': """\
 .prose-section ol.ukes-programme-list > li { margin-bottom: 1.15rem; }

@@ -19,10 +19,9 @@ Priorities, in order:
 
 Ledger: `_role.md`.
 
-## Copy rules
+## Unlinked pages
 
-- Do not offer "training workshops" or named training curricula in site copy. Steve does not want to advertise workshop delivery; keep training as a brief, vague mention ("we help your team build the skills...").
-  - The one exception is `content/team-package.md` (`/team-package`), the paid three-month package Steve agreed on 10 December 2026, which sets out its training in full. No other page links to it until Steve says so.
+- `content/team-package.md` (`/team-package`) is live, but no menu or other page links to it (Steve, 10 December 2026). Keep it that way until he says otherwise.
 
 ## Compliance and product claims
 

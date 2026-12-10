@@ -13,7 +13,7 @@ nav_children:
   - label: Bibliography
     path: https://garden.causalmap.app/bibliography
   - label: Events
-    path: /events/tags/academic-presentations
+    path: /events
   - label: Videos
     path: https://youtube.com/playlist?list=PLSCKdSxlLlfGfcab5njcT57xzU0hOURc-&si=jX6S7fu43kBzHnRc
   - label: Newsletters
@@ -37,9 +37,9 @@ Read about how organisations have used Causal Map in their work: [Case studies](
 
 Academic papers, reports, and publications related to causal mapping: [Bibliography](https://garden.causalmap.app/bibliography).
 
-## [Academic presentations](/events/tags/academic-presentations)
+## [Events](/events)
 
-Talks, workshops, posters and webinars where we have presented Causal Map and causal mapping: [Academic presentations](/events/tags/academic-presentations).
+Upcoming talks, webinars and sessions, and write-ups of the talks, workshops, posters and webinars where we have presented Causal Map and causal mapping: [Events](/events).
 
 ## [Videos](https://youtube.com/playlist?list=PLSCKdSxlLlfGfcab5njcT57xzU0hOURc-&si=jX6S7fu43kBzHnRc)
 
