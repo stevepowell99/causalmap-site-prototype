@@ -22,6 +22,7 @@ Ledger: `_role.md`.
 ## Copy rules
 
 - Do not offer "training workshops" or named training curricula in site copy. Steve does not want to advertise workshop delivery; keep training as a brief, vague mention ("we help your team build the skills...").
+  - The one exception is `content/team-package.md` (`/team-package`), the paid three-month package Steve agreed on 10 December 2026, which sets out its training in full. No other page links to it until Steve says so.
 
 ## Compliance and product claims
 
