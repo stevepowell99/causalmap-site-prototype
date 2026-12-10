@@ -26,12 +26,12 @@ Themes may swap between dates.
 
 | Thursday | Theme |
 |---|---|
-| 14 January | From transcript to map in ten minutes, using the free example project |
+| 14 January | Working together: sharing a project, real-time collaboration and versions |
 | 21 January | Code Like Me: code a few sources by hand, then ask MapCat to code the others the same way |
 | 28 January | Your first AI interview in QualiaInterviews: write the interview guide, test it yourself, share the link |
 | 4 February | MapCat: asking questions of a project in a chat |
 | 11 February | Importing survey responses from KoboToolbox, Qualtrics and other survey tools |
-| 18 February | Path tracing: following the causes from one factor to another, and why a traced path is not a claim anybody made |
+| 18 February | Causal Map for Zotero: causal maps from the literature |
 | 25 February | Piloting a QualiaInterviews interview with the Auto Respondent, a simulated respondent whose personality you describe |
 | 4 March | Causal Map inside Claude, ChatGPT and other AI apps, through our MCP server |
 | 11 March | Filtering links with AI |
