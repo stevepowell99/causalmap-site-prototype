@@ -26,11 +26,11 @@ Themes may swap between dates.
 
 | Thursday | Theme |
 |---|---|
-| 14 January | <span class="cm-badge">Causal Map</span> The Link Frequency and Factor Frequency filters: showing only what many sources mention |
+| 14 January | <span class="cm-badge">Causal Map</span> Importing and exporting: survey responses from KoboToolbox, Qualtrics and other survey tools; maps to and from Kumu and PRSM; round-tripping a project through Excel |
 | 21 January | <span class="cm-badge">Causal Map</span> The Path Tracing filter: following the causes from one factor to another |
 | 28 January | <span class="qualia-badge">Qualia</span> **QualiaInterviews**: your first interview. The Interview Advisor drafts your instructions, you try them in the Test Panel, then share the link |
 | 4 February | <span class="cm-badge">Causal Map</span> MapCat: asking questions of a project in a chat |
-| 11 February | <span class="cm-badge">Causal Map</span> Importing and exporting: survey responses from KoboToolbox, Qualtrics and other survey tools; maps to and from Kumu and PRSM; round-tripping a project through Excel |
+| 11 February | <span class="cm-badge">Causal Map</span> The Animate filter: playing a map frame by frame, one year, stage or survey wave at a time |
 | 18 February | <span class="cm-badge">Causal Map</span> Causal Map for Zotero: causal maps from the literature |
 | 25 February | <span class="qualia-badge">Qualia</span> **QualiaInterviews**: piloting an interview with the Auto-respondent, a simulated respondent whose personality you describe |
 | 4 March | <span class="cm-badge">Causal Map</span> Causal Map inside Claude, ChatGPT and other AI apps, through our MCP server |
