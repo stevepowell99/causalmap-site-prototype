@@ -95,7 +95,7 @@ Any page can carry a `tags` list in its front matter (and an optional `date`). T
 
 Tag pages are generated, not authored: there is no markdown file for them. They are excluded from the top nav and reachable through the chips or a direct link. The event write-ups in `content/events/` (conference talks, workshops, webinars) use this with `tags: [academic-presentations]`. Their images live in `content/assets/events/`.
 
-`/events` is generated the same way and lists every dated page in `content/events/`: those still to come under Upcoming, soonest first, then the rest by year. An event is upcoming until its `date_end` (or its `date`, for one day) has passed; a short script on the page hides an upcoming card once its day has gone, so the list stays right between builds. To announce an event, add its page to `content/events/` with its `date` (and `date_end` for more than one day) and how to register; after it, add the write-up to the same page. Only firm dates go there: pencilled sessions stay in the Marketing role's training plan.
+`/events` is generated the same way and lists every dated page in `content/events/`: those still to come under Upcoming, soonest first, then the rest by year. An event is upcoming until its `date_end` (or its `date`, for one day) has passed; a short script on the page hides an upcoming card once its day has gone, so the list stays right between builds. To announce an event, add its page to `content/events/` with its `date` (and `date_end` for more than one day) and how to register; after it, add the write-up to the same page. A pencilled session can go on with `provisional: true`, which shows its card in grey with its date marked provisional.
 
 ## Facts from the Causal Map app
 

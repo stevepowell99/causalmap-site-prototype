@@ -61,11 +61,16 @@ def render_tag_chips(tags):
             f'<div class="tag-chips">{chips}</div></div></section>')
 
 def event_card(page, label, data_end=None):
-    """One event as a search-result card; data_end lets the events page hide it once it has passed."""
+    """One event as a search-result card; data_end lets the events page hide it once it has passed.
+    An upcoming event with `provisional: true` is greyed out and its date marked provisional."""
     desc = normalize_whitespace(page.get("description", ""))
     attr = f' data-event-end="{html_lib.escape(data_end)}"' if data_end else ""
+    css = "search-result-card"
+    if data_end and page.get("provisional"):
+        css += " event-provisional"
+        label = f"Provisional: {label}"
     return (
-        f'<article class="search-result-card"{attr}>'
+        f'<article class="{css}"{attr}>'
         f'<h2><a href="{page["_path"]}">{html_lib.escape(page.get("title", "Untitled"))}</a></h2>'
         + (f'<p class="search-result-desc">{html_lib.escape(label)}</p>' if label else "")
         + (f'<p class="search-result-snippet">{html_lib.escape(desc)}</p>' if desc else "")
@@ -198,8 +203,8 @@ def add_events_page(pages, cfg):
         '<h2 class="events-heading">Upcoming</h2>'
         + (f'<div class="search-results">{upcoming_cards}</div>' if upcoming_cards else "")
         + '<div class="events-note">'
-        + md(f"We list talks, webinars and sessions here once their dates are fixed. "
-             f"To hear about new ones, subscribe to [our newsletter]({NEWSLETTER_URL}).")
+        + md(("Events in grey are provisional. " if any(p.get("provisional") for p in upcoming) else "")
+             + f"To hear about new events, subscribe to [our newsletter]({NEWSLETTER_URL}).")
         + "</div>"
         + '<h2 class="events-heading">Past</h2>'
         + cards_by_year(past, heading="h3")
@@ -420,6 +425,8 @@ CSS = {
 .events-heading { font-size: 1.6rem; font-weight: 700; color: var(--cm-ink); margin: 3rem 0 1.25rem; }
 .events-heading:first-child { margin-top: 0; }
 .events-note { color: #666; margin: 1.25rem 0 0; }
+.search-result-card.event-provisional { background: #f5f5f5; border-left-color: #bbb; }
+.event-provisional h2 a, .event-provisional .search-result-desc, .event-provisional .search-result-snippet { color: #888; }
 """,
     'prose_lists': """\
 .prose-section ol.ukes-programme-list > li { margin-bottom: 1.15rem; }
