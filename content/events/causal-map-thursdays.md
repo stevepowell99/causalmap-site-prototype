@@ -1,24 +1,30 @@
 ---
-title: "Causal Map Thursdays: a weekly live session"
+title: "Causal Map Thursdays: an informal weekly drop-in"
 path: /events/causal-map-thursdays
 date: 2027-01-14
 date_end: 2027-03-25
-description: "Thursdays at 16:00 UK time, online: a live demonstration of one feature of Causal Map or Qualia, then questions and discussion."
+description: "Thursdays at 16:00 UK time, online: an informal half-hour with a live demonstration of one feature of Causal Map or Qualia, then questions and discussion. Come to one, or to all of them."
 sections:
   - type: hero-light
-    headline: "Causal Map Thursdays: a weekly live session"
+    headline: "Causal Map Thursdays: an informal weekly drop-in"
     subhead: |
-      Thursdays from 14 January 2027, 16:00 to 16:30 UK time · online
+      Thursdays from 14 January 2027, 16:00 to 16:30 UK time · online · free
   - type: prose
 ---
 
-On Thursdays from 16:00 to 16:30 UK time, Steve Powell spends 5 to 10 minutes demonstrating one feature of the Causal Map app live, or now and then one of [Rubicon](https://rubicon.causalmap.app). Then there is time for questions and discussion, on that theme or on anything else you bring. Each session is free.
+On Thursdays from 16:00 to 16:30 UK time, Steve Powell spends 5 to 10 minutes demonstrating one feature of the Causal Map app live, or now and then one of [Rubicon](https://rubicon.causalmap.app). The rest of the half-hour is for questions and discussion, on that theme or on anything else you bring. Each session is free.
 
 The session on the last Thursday of each month is about [QualiaInterviews](https://qualiainterviews.com), our app for AI-led interviews, or [Qualia Workshops](https://qualiaworkshops.causalmap.app), our app for group workshops.
 
 Join on Google Meet at [meet.google.com/taz-srhp-mco](https://meet.google.com/taz-srhp-mco), the same link every week. [Add the series to your Google Calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Causal%20Map%20Thursdays&dates=20270114T160000/20270114T163000&ctz=Europe/London&recur=RRULE:FREQ%3DWEEKLY%3BBYDAY%3DTH&location=https://meet.google.com/taz-srhp-mco&details=A%20live%20demonstration%20of%20one%20feature%20of%20Causal%20Map%20or%20Qualia%2C%20then%20questions%20and%20discussion.%0AJoin:%20https://meet.google.com/taz-srhp-mco%0AThemes%20and%20dates:%20https://causalmap.app/events/causal-map-thursdays/).
 
-Steve's demonstration is recorded and published on our [YouTube channel](https://www.youtube.com/@causalmapapp) and on LinkedIn. He stops recording before the questions and discussion, which are not recorded.
+## What to expect
+
+Expect a small, informal group. Starter questions and expert questions are equally welcome, so come along whether you've never opened the app or have been coding transcripts in it for years.
+
+Drop in for the one theme that interests you, or come to them all; you won't need to have seen the earlier sessions. Ask a question, join in the discussion, or keep your camera off and just listen (lurking is fine).
+
+Steve records each demonstration for our [YouTube channel](https://www.youtube.com/@causalmapapp) and LinkedIn, warts and all, so expect the odd slip: a wrong click, or a filter that needs a second try. He stops recording when the demonstration ends, so the questions and discussion are not recorded.
 
 ## Programme, January to March 2027
 
