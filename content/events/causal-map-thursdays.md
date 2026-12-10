@@ -26,16 +26,16 @@ Themes may swap between dates.
 
 | Thursday | Theme |
 |---|---|
-| 14 January | The Link Frequency and Factor Frequency filters: showing only what many sources mention |
-| 21 January | The Path Tracing filter: following the causes from one factor to another |
+| 14 January | <span class="cm-badge">Causal Map</span> The Link Frequency and Factor Frequency filters: showing only what many sources mention |
+| 21 January | <span class="cm-badge">Causal Map</span> The Path Tracing filter: following the causes from one factor to another |
 | 28 January | <span class="qualia-badge">Qualia</span> **QualiaInterviews**: your first interview. The Interview Advisor drafts your instructions, you try them in the Test Panel, then share the link |
-| 4 February | MapCat: asking questions of a project in a chat |
-| 11 February | Importing survey responses from KoboToolbox, Qualtrics and other survey tools |
-| 18 February | Causal Map for Zotero: causal maps from the literature |
+| 4 February | <span class="cm-badge">Causal Map</span> MapCat: asking questions of a project in a chat |
+| 11 February | <span class="cm-badge">Causal Map</span> Importing survey responses from KoboToolbox, Qualtrics and other survey tools |
+| 18 February | <span class="cm-badge">Causal Map</span> Causal Map for Zotero: causal maps from the literature |
 | 25 February | <span class="qualia-badge">Qualia</span> **QualiaInterviews**: piloting an interview with the Auto-respondent, a simulated respondent whose personality you describe |
-| 4 March | Causal Map inside Claude, ChatGPT and other AI apps, through our MCP server |
-| 11 March | The Soft Recode Plus filter: grouping messy factor labels under names you choose |
-| 18 March | Vignettes: a written summary of the whole map, or of one typical source |
+| 4 March | <span class="cm-badge">Causal Map</span> Causal Map inside Claude, ChatGPT and other AI apps, through our MCP server |
+| 11 March | <span class="cm-badge">Causal Map</span> The Soft Recode Plus filter: grouping messy factor labels under names you choose |
+| 18 March | <span class="cm-badge">Causal Map</span> Vignettes: a written summary of the whole map, or of one typical source |
 | 25 March | <span class="qualia-badge">Qualia</span> **Qualia Workshops**: an interview by Qualia, with everyone in their own booth at once |
 
 To get started before then, see [Learning causal mapping: where to start](https://garden.causalmap.app/learn/) and [Learning QualiaInterviews: where to start](https://garden.causalmap.app/learn-qualia/).
