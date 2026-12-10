@@ -69,3 +69,91 @@
 - date: 2021-03-25
   title: "Introduction to QuIP"
   description: "A Social Value UK webinar, online, with Fiona Remnant and Steve Powell."
+
+- date: 2026-08
+  title: "Mapeamento causal assistido por IA para avaliação inclusiva: Ouvindo em escala"
+  description: "A talk in Portuguese at RBMA 2026, in the session \"Inovação para o impacto coletivo\", by Gabriele Caldas and Steve Powell."
+
+- date: 2026-02-13
+  title: "Causal Map 4 drop-in session"
+  description: "An online drop-in session on Causal Map 4, open to anyone who registered."
+
+- date: 2025-11-19
+  title: "QualiaInterviews workshop for WBEN and INES"
+  description: "A hands-on online workshop on QualiaInterviews for WBEN and INES (Serbia), with Steve Powell and Gabriele Caldas."
+
+- date: 2025-06-05
+  title: "Introduction to QualiaInterviews at SWIDN"
+  description: "An online introduction to QualiaInterviews for the South West International Development Network, with Steve Powell and Gabriele Caldas."
+
+- date: 2025-05
+  title: "Talk at the EES AI Coffee Club"
+  description: "A talk by Steve Powell at the European Evaluation Society's AI Coffee Club, online."
+
+- date: 2025-04
+  title: "AI Tool To Conduct Qualitative Interviews"
+  description: "A webinar hosted by Ann-Murray Brown, online, with Steve Powell and Gabriele Caldas."
+
+- date: 2025-02
+  title: "AI-enabled data collection at the MERL Tech Sandbox"
+  description: "A webinar for the MERL Tech Initiative's Sandbox working group, online, with Steve Powell."
+
+- date: 2024-11-14
+  title: "AI-enabled qualitative data synthesis"
+  description: "An online panel hosted by Grace Lyn Higdon, with Steve Powell, Elizabeth Long and Niamh Barry."
+
+- date: 2024-09-18
+  title: "What next? From evaluating to anticipating"
+  description: "A plenary by James Copestake at the Australian Evaluation Society conference, Melbourne."
+
+- date: 2024-04-16
+  title: "Introduction to the Qualitative Impact Protocol (QuIP)"
+  description: "A Causal Pathways Initiative introductory webinar, online, with Fiona Remnant and James Copestake."
+
+- date: 2024-03-05
+  title: "Synthesising stories at the Charity Evaluation Working Group"
+  description: "A lunchtime talk by Steve Powell for the Charity Evaluation Working Group (CHEW), online."
+
+- date: 2024-01-24
+  title: "Synthesising stories: using AI to understand stories, rapidly, rigorously and at scale"
+  description: "A talk by Steve Powell for the Wales PSU."
+
+- date: 2024-01-16
+  title: "Synthesising narratives: using AI to understand stakeholders' causal landscapes"
+  description: "A seminar by Steve Powell in Bath (DPRP 2024)."
+
+- date: 2023-10-10
+  title: "Making causality visible amid complexity"
+  description: "A full-day Causal Pathways workshop at AEA 2023, Indianapolis, with Fiona Remnant, Abdoul Karim Coulibaly, Marina Apgar and Jewlya Lynn."
+
+- date: 2023-10
+  title: "Using Causal Mapping to combine and visualize causal pathways within Outcome Harvesting interviews"
+  description: "Steve Powell and Heather Britt's part of the AEA 2023 panel \"Rigorous stories: How Outcome Harvesting can be a tool for understanding when, where, why and how change happens\"."
+
+- date: 2023-09
+  title: "Auto-interviewing with StorySurvey"
+  description: "A talk by Steve Powell for Susanne Friese's Qeludra."
+
+- date: 2023-03
+  title: "Automatic collection and (semi-)automatic coding and analysis of qualitative data with LLMs like GPT-4"
+  description: "A seminar at the University of Bath's Centre for Qualitative Research."
+
+- date: 2023-02
+  title: "What could possibly go wrong?! Exploring stories of evaluation failures with StorySurvey"
+  description: "A workshop by Steve Powell for the European Evaluation Society's working groups on digitalisation and evaluation."
+
+- date: 2021-07
+  title: "StorySurvey: thinking in stories"
+  description: "A UK Evaluation Society Toolshare session."
+
+- date: 2021-03-22
+  title: "Causal mapping as an example of a qualitative research approach"
+  description: "A guest lecture by Steve Powell for the International Masters in Democracy and Human Rights (Sarajevo and Bologna)."
+
+- date: 2020-09
+  title: "Using causal maps to answer questions about value"
+  description: "A talk for Social Value International by Steve Powell and Fiona Remnant."
+
+- date: 2020-07
+  title: "Causal Map: a new web app for causal mapping, particularly for evaluators"
+  description: "A talk introducing the Causal Map web app."

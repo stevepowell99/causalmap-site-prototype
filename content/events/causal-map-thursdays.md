@@ -16,7 +16,9 @@ On Thursdays from 16:00 to 16:30 UK time, Steve Powell spends 5 to 10 minutes de
 
 The session on the last Thursday of each month is about [QualiaInterviews](https://qualiainterviews.com), our app for AI-led interviews, or [Qualia Workshops](https://qualiaworkshops.causalmap.app), our app for group workshops.
 
-Steve's demonstration is recorded and goes on our [YouTube channel](https://www.youtube.com/@causalmapapp). The joining link will be on this page before the first session.
+Join on Google Meet at [meet.google.com/taz-srhp-mco](https://meet.google.com/taz-srhp-mco), the same link every week. [Add the series to your Google Calendar](https://calendar.google.com/calendar/render?action=TEMPLATE&text=Causal%20Map%20Thursdays&dates=20270114T160000/20270114T163000&ctz=Europe/London&recur=RRULE:FREQ%3DWEEKLY%3BBYDAY%3DTH&location=https://meet.google.com/taz-srhp-mco&details=A%20live%20demonstration%20of%20one%20feature%20of%20Causal%20Map%20or%20Qualia%2C%20then%20questions%20and%20discussion.%0AJoin:%20https://meet.google.com/taz-srhp-mco%0AThemes%20and%20dates:%20https://causalmap.app/events/causal-map-thursdays/).
+
+Steve's demonstration is recorded and published on our [YouTube channel](https://www.youtube.com/@causalmapapp) and on LinkedIn. He stops recording before the questions and discussion, which are not recorded.
 
 ## Programme, January to March 2027
 
