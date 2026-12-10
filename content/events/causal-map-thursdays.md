@@ -26,7 +26,7 @@ Themes may swap between dates.
 
 | Thursday | Theme |
 |---|---|
-| 14 January | Live collaboration: two people coding one project at the same time |
+| 14 January | The Link Frequency and Factor Frequency filters: showing only what many sources mention |
 | 21 January | The Path Tracing filter: following the causes from one factor to another |
 | 28 January | <span class="qualia-badge">Qualia</span> **QualiaInterviews**: your first interview. The Interview Advisor drafts your instructions, you try them in the Test Panel, then share the link |
 | 4 February | MapCat: asking questions of a project in a chat |
