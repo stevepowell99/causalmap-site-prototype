@@ -1,7 +1,7 @@
 ---
 title: "Impact evaluation: causal maps, mechanisms and middle range theory"
 path: /events/cedil-seminar
-date: 2022
+date: 2022-02-23
 description: A recorded CEDIL seminar with James Copestake, Nancy Cartwright, Gary Goertz and Steve Powell on causal mapping, mechanisms and middle range theory in impact evaluation.
 tags: [academic-presentations]
 sections:

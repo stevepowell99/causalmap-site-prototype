@@ -1,0 +1,71 @@
+# Past talks, webinars and seminars that have no page of their own in content/events/.
+# /events lists them under Past with the event pages, newest first.
+# Fields: date (YYYY-MM-DD, or YYYY-MM when only the month is known), title, description, url (optional,
+# a public page: recording, slides or the host's event page).
+# Steve's formal conference papers are recorded in Zotero My Publications, not here.
+
+- date: 2026-12-03
+  title: "AI-led Qualitative Interviews: Design, Quality and Ethics"
+  description: "A free 90-minute seminar on Instats, online, by Steve Powell."
+  url: https://instats.org/seminar/ai-led-qualitative-interviews-design-qua
+
+- date: 2026-12-01
+  title: "Causal Mapping of Qualitative Data"
+  description: "A free 90-minute seminar on Instats, online, by Steve Powell."
+  url: https://instats.org/seminar/causal-mapping-of-qualitative-data
+
+- date: 2026-06-16
+  title: "How robust are your causal pathways?"
+  description: "A Causal Pathways Initiative Coffee Break, online, with Steve Powell and Gabriele Caldas. Recording on YouTube."
+  url: https://youtu.be/yMXgEazF8LY
+
+- date: 2026-05-27
+  title: "The Nitty Gritty of a Causal Pathways Evaluation Design and Implementation"
+  description: "An online training for the Causal Pathways Initiative, with Portuguese interpretation, by Steve Powell and Alison Gold."
+
+- date: 2026-05-21
+  title: "Causal mapping at Amsterdam UMC"
+  description: "A talk by Steve Powell to the Amsterdam Public Health Systems Science special interest group."
+
+- date: 2026-03-25
+  title: "AI and Qual Research"
+  description: "A session of the Tech4Good South West AI Peer Network, with Steve Powell and Gabriele Caldas."
+
+- date: 2025-12-02
+  title: "AI-led interviews with Qualia: a UK Evaluation Society webinar"
+  description: "A lunchtime webinar for the UK Evaluation Society, online, with Steve Powell and Gabriele Caldas."
+
+- date: 2025-11
+  title: "Causal Map 4 launch event"
+  description: "The online launch of Causal Map 4, with Steve Powell. Recording on YouTube."
+  url: https://youtu.be/bu8rU4tcCAQ
+
+- date: 2025-03-18
+  title: "Hands-on with QualiaInterviews at the Bond MEL Group"
+  description: "A hands-on session for the Bond monitoring, evaluation and learning group in London, hosted by The Salvation Army, with Steve Powell."
+
+- date: 2025-03-13
+  title: "Causal mapping at the Most Significant Change knowledge exchange day, Wales"
+  description: "A talk by Steve Powell at a Most Significant Change day for social care in Wales, at the National Botanic Garden of Wales."
+
+- date: 2025-02-25
+  title: "Implementing an AI-led interview with many respondents"
+  description: "A free European Evaluation Society Learning Hub webinar, online, with Steve Powell and Gabriele Caldas."
+  url: https://qualiainterviews.com/blog/ees-webinar-2025
+
+- date: 2023-03
+  title: "Auto-interviewing with ChatGPT and StorySurvey3"
+  description: "A UK Evaluation Society Toolshare session by Rick Davies and Steve Powell."
+
+- date: 2023-02-23
+  title: "How to code, analyse and visualise qualitative information about causal connections with Causal Map"
+  description: "A Sage Research Methods webinar, online, with Steve Powell, Fiona Remnant and Hannah Mishan."
+  url: https://researchmethodscommunity.sagepub.com/how-to/qualitative-analysis-causal-map
+
+- date: 2021-06-29
+  title: "QuIP and causal mapping at Inspiring Impact Wales"
+  description: "A seminar-style panel run by WCVA, online: Fiona Remnant presented, with Steve Powell for questions."
+
+- date: 2021-03-25
+  title: "Introduction to QuIP"
+  description: "A Social Value UK webinar, online, with Fiona Remnant and Steve Powell."

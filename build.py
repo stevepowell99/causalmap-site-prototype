@@ -16,6 +16,7 @@ from datetime import date
 from pathlib import Path
 
 import sitegen
+import yaml
 from sitegen import md, normalize_whitespace
 
 ROOT = Path(__file__).parent
@@ -69,9 +70,11 @@ def event_card(page, label, data_end=None):
     if data_end and page.get("provisional"):
         css += " event-provisional"
         label = f"Provisional: {label}"
+    title = html_lib.escape(page.get("title", "Untitled"))
+    href = page.get("_path") or page.get("url")
     return (
         f'<article class="{css}"{attr}>'
-        f'<h2><a href="{page["_path"]}">{html_lib.escape(page.get("title", "Untitled"))}</a></h2>'
+        + (f'<h2><a href="{html_lib.escape(href)}">{title}</a></h2>' if href else f"<h2>{title}</h2>")
         + (f'<p class="search-result-desc">{html_lib.escape(label)}</p>' if label else "")
         + (f'<p class="search-result-snippet">{html_lib.escape(desc)}</p>' if desc else "")
         + "</article>"
@@ -152,6 +155,14 @@ def add_tag_pages(pages, cfg):
 
 EVENTS_PATH = "/events"
 NEWSLETTER_URL = "https://causalmap.eo.page/newsletter"
+PAST_EVENTS_FILE = ROOT / "data" / "past-events.yml"  # past talks without a page of their own
+
+def load_past_events():
+    rows = yaml.safe_load(PAST_EVENTS_FILE.read_text(encoding="utf-8")) or []
+    for row in rows:
+        if not row.get("date") or not row.get("title"):
+            raise SystemExit(f"{PAST_EVENTS_FILE.name}: every row needs a date and a title ({row})")
+    return rows
 
 def is_event_page(page):
     path = str(page.get("_path") or "")
@@ -203,7 +214,8 @@ def add_events_page(pages, cfg):
         if p.get("provisional"):  # the flag is the only source of the word on the event's own page
             p["_content_html"] = p["_content_html"].replace("</section>", "</section>" + _PROVISIONAL_NOTE, 1)
     upcoming = sorted((p for p in events if is_upcoming(p, today)), key=lambda p: str(p["date"]))
-    past = sorted((p for p in events if not is_upcoming(p, today)), key=lambda p: str(p["date"]), reverse=True)
+    past = [p for p in events if not is_upcoming(p, today)] + load_past_events()
+    past.sort(key=lambda p: str(p["date"]), reverse=True)
     upcoming_cards = "".join(event_card(p, event_day_label(p), data_end=event_end(p)) for p in upcoming)
     body = (
         '<h2 class="events-heading">Upcoming</h2>'
