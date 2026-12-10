@@ -460,6 +460,11 @@ CSS = {
 .prose-section ol.ukes-programme-list p:last-child { margin-bottom: 0; }
 """,
     'after_prose': """\
+/* ---- Qualia rows in a programme table: the theme cell starts with <span class="qualia-badge">Qualia</span> ---- */
+.qualia-badge { display: inline-block; background: #0a9d78; color: #fff; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; padding: 0.12rem 0.5rem; border-radius: 999px; margin-right: 0.45rem; vertical-align: 0.08em; }
+.prose-section tr:has(.qualia-badge) td { background: #e8f6f1; }
+.prose-section tr:has(.qualia-badge) td:first-child { box-shadow: inset 4px 0 0 #0a9d78; color: #0b7a5e; }
+
 /* ---- Event post images ---- */
 .prose-section img { max-width: 100%; height: auto; border-radius: var(--radius); margin: 1.25rem 0; display: block; }
 .prose-section .img-row { display: flex; gap: 1rem; flex-wrap: wrap; margin: 1.25rem 0; }

@@ -28,14 +28,14 @@ Themes may swap between dates.
 |---|---|
 | 14 January | Working together: sharing a project, real-time collaboration and versions |
 | 21 January | Code Like Me: code a few sources by hand, then ask MapCat to code the others the same way |
-| 28 January | Your first AI interview in QualiaInterviews: write the interview guide, test it yourself, share the link |
+| 28 January | <span class="qualia-badge">Qualia</span> **QualiaInterviews**: your first AI interview. Write the interview guide, test it yourself, share the link |
 | 4 February | MapCat: asking questions of a project in a chat |
 | 11 February | Importing survey responses from KoboToolbox, Qualtrics and other survey tools |
 | 18 February | Causal Map for Zotero: causal maps from the literature |
-| 25 February | Piloting a QualiaInterviews interview with the Auto Respondent, a simulated respondent whose personality you describe |
+| 25 February | <span class="qualia-badge">Qualia</span> **QualiaInterviews**: piloting an interview with the Auto Respondent, a simulated respondent whose personality you describe |
 | 4 March | Causal Map inside Claude, ChatGPT and other AI apps, through our MCP server |
 | 11 March | Filtering links with AI |
 | 18 March | AI vignettes: a written summary of the map on screen |
-| 25 March | Qualia Workshops: polls, breakout rooms, and booths where Qualia interviews everyone at once |
+| 25 March | <span class="qualia-badge">Qualia</span> **Qualia Workshops**: polls, breakout rooms, and booths where Qualia interviews everyone at once |
 
 To get started before then, see [Learning causal mapping: where to start](https://garden.causalmap.app/learn/) and [Learning QualiaInterviews: where to start](https://garden.causalmap.app/learn-qualia/).
