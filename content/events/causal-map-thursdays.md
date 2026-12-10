@@ -26,16 +26,16 @@ Themes may swap between dates.
 
 | Thursday | Theme |
 |---|---|
-| 14 January | Working together: sharing a project, real-time collaboration and versions |
-| 21 January | Code Like Me: code a few sources by hand, then ask MapCat to code the others the same way |
-| 28 January | <span class="qualia-badge">Qualia</span> **QualiaInterviews**: your first AI interview. Write the interview guide, test it yourself, share the link |
+| 14 January | Live collaboration: two people coding one project at the same time |
+| 21 January | The Path Tracing filter: following the causes from one factor to another |
+| 28 January | <span class="qualia-badge">Qualia</span> **QualiaInterviews**: your first interview. The Interview Advisor drafts your instructions, you try them in the Test Panel, then share the link |
 | 4 February | MapCat: asking questions of a project in a chat |
 | 11 February | Importing survey responses from KoboToolbox, Qualtrics and other survey tools |
 | 18 February | Causal Map for Zotero: causal maps from the literature |
-| 25 February | <span class="qualia-badge">Qualia</span> **QualiaInterviews**: piloting an interview with the Auto Respondent, a simulated respondent whose personality you describe |
+| 25 February | <span class="qualia-badge">Qualia</span> **QualiaInterviews**: piloting an interview with the Auto-respondent, a simulated respondent whose personality you describe |
 | 4 March | Causal Map inside Claude, ChatGPT and other AI apps, through our MCP server |
-| 11 March | Filtering links with AI |
-| 18 March | AI vignettes: a written summary of the map on screen |
-| 25 March | <span class="qualia-badge">Qualia</span> **Qualia Workshops**: polls, breakout rooms, and booths where Qualia interviews everyone at once |
+| 11 March | The Soft Recode Plus filter: grouping messy factor labels under names you choose |
+| 18 March | Vignettes: a written summary of the whole map, or of one typical source |
+| 25 March | <span class="qualia-badge">Qualia</span> **Qualia Workshops**: an interview by Qualia, with everyone in their own booth at once |
 
 To get started before then, see [Learning causal mapping: where to start](https://garden.causalmap.app/learn/) and [Learning QualiaInterviews: where to start](https://garden.causalmap.app/learn-qualia/).
