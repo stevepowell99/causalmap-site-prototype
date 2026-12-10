@@ -396,10 +396,15 @@ def footer(cfg):
       <a href="/ethical-principles">Ethical Principles</a>
       <a href="https://causalmap.eo.page/newsletter">Newsletter</a>
     </div>
+    <div class="footer-links">
+      <a href="https://garden.causalmap.app/learn/">Learn Causal Map</a>
+      <a href="https://garden.causalmap.app/learn-qualia/">Learn Qualia</a>
+      <a href="/events">Events</a>
+    </div>
     <div class="footer-social">
       <a href="https://www.linkedin.com/company/causalmap">LinkedIn</a>
       <a href="mailto:hello@causalmap.app">Email</a>
-      <a href="https://www.youtube.com/watch?v=YskPTmWfADw&list=PLSCKdSxlLlfGfcab5njcT57xzU0hOURc-">YouTube</a>
+      <a href="https://www.youtube.com/@causalmapapp">YouTube</a>
       <a href="https://github.com/stevepowell99/">GitHub</a>
     </div>
     <a class="footer-badge" href="https://swidn.org.uk"><img src="/assets/swidn-member.png" alt="SWIDN member" width="96" height="36"></a>

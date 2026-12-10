@@ -6,6 +6,10 @@ nav_label: Resources
 nav_children:
   - label: Resources
     path: /resources
+  - label: Learn Causal Map
+    path: https://garden.causalmap.app/learn/
+  - label: Learn Qualia
+    path: https://garden.causalmap.app/learn-qualia/
   - label: The Guide
     path: https://garden.causalmap.app/
   - label: Case studies
@@ -15,7 +19,7 @@ nav_children:
   - label: Events
     path: /events
   - label: Videos
-    path: https://youtube.com/playlist?list=PLSCKdSxlLlfGfcab5njcT57xzU0hOURc-&si=jX6S7fu43kBzHnRc
+    path: https://www.youtube.com/@causalmapapp
   - label: Newsletters
     path: https://www.linkedin.com/newsletters/causal-mapping-evaluation-ai-7201488452201185280/
 description: Case studies, publications, and learning materials.
@@ -24,6 +28,13 @@ sections:
     headline: Resources
     subhead: Case studies, publications, and learning materials.
 ---
+
+## Where to start
+
+Each family of our products has a page in the Guide that says where to begin.
+
+- [Learning causal mapping: where to start](https://garden.causalmap.app/learn/), for the Causal Map app, Rubicon and our MCP server
+- [Learning QualiaInterviews: where to start](https://garden.causalmap.app/learn-qualia/), for QualiaInterviews and Qualia Workshops
 
 ## [<span class="hl hl-yellow">The Guide</span>](https://garden.causalmap.app/)
 
@@ -41,9 +52,9 @@ Academic papers, reports, and publications related to causal mapping: [Bibliogra
 
 Upcoming talks, webinars and sessions, and write-ups of the talks, workshops, posters and webinars where we have presented Causal Map and causal mapping: [Events](/events).
 
-## [Videos](https://youtube.com/playlist?list=PLSCKdSxlLlfGfcab5njcT57xzU0hOURc-&si=jX6S7fu43kBzHnRc)
+## [Videos](https://www.youtube.com/@causalmapapp)
 
-Watch tutorials and walkthroughs on our <span class="hl hl-pink">[YouTube channel](https://youtube.com/playlist?list=PLSCKdSxlLlfGfcab5njcT57xzU0hOURc-&si=jX6S7fu43kBzHnRc)</span>.
+Tutorials, walkthroughs and recordings of our webinars are on our <span class="hl hl-pink">[YouTube channel](https://www.youtube.com/@causalmapapp)</span>.
 
 ## [Newsletters](https://www.linkedin.com/newsletters/causal-mapping-evaluation-ai-7201488452201185280/)
 
