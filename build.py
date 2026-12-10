@@ -193,9 +193,15 @@ _HIDE_PASSED = """<script>
 })();
 </script>"""
 
+_PROVISIONAL_NOTE = ('<section class="event-provisional-note"><div class="container">'
+                     '<p>Provisional: the dates and details may still change.</p></div></section>')
+
 def add_events_page(pages, cfg):
     today = date.today().isoformat()
     events = [p for p in pages if is_event_page(p)]
+    for p in events:
+        if p.get("provisional"):  # the flag is the only source of the word on the event's own page
+            p["_content_html"] = p["_content_html"].replace("</section>", "</section>" + _PROVISIONAL_NOTE, 1)
     upcoming = sorted((p for p in events if is_upcoming(p, today)), key=lambda p: str(p["date"]))
     past = sorted((p for p in events if not is_upcoming(p, today)), key=lambda p: str(p["date"]), reverse=True)
     upcoming_cards = "".join(event_card(p, event_day_label(p), data_end=event_end(p)) for p in upcoming)
@@ -426,6 +432,8 @@ CSS = {
 .events-heading:first-child { margin-top: 0; }
 .events-note { color: #666; margin: 1.25rem 0 0; }
 .search-result-card.event-provisional { background: #f5f5f5; border-left-color: #bbb; }
+.event-provisional-note { background: #f5f5f5; color: #666; font-weight: 600; padding: 0.75rem 0; }
+.event-provisional-note p { margin: 0; }
 .event-provisional h2 a, .event-provisional .search-result-desc, .event-provisional .search-result-snippet { color: #888; }
 """,
     'prose_lists': """\

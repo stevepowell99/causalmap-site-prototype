@@ -9,7 +9,7 @@ sections:
   - type: hero-light
     headline: "Causal Map Thursdays: a weekly live session"
     subhead: |
-      Most Thursdays from 14 January 2027, 16:00 to 16:30 UK time · online · provisional
+      Most Thursdays from 14 January 2027, 16:00 to 16:30 UK time · online
   - type: prose
 ---
 
