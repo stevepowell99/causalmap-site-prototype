@@ -22,9 +22,9 @@ Choose your subscription directly from the Account tab in the app: [app.causalma
 
 **Private** (from £18/month): Keep your projects private. Email support.
 
-**Pro** (from £38/month): Everything in Private, plus [versioning](https://garden.causalmap.app/versioning/), [bookmarks and reports](https://garden.causalmap.app/bookmarks-reports/), and a dedicated [statistics panel](https://garden.causalmap.app/pivot-panel/). The AI version adds [Code Like Me](https://garden.causalmap.app/ai-coding-mapcat/), with MapCat on Claude Opus.
+**Pro** (from £38/month): Everything in Private, plus [versioning](https://garden.causalmap.app/versioning/), [bookmarks and reports](https://garden.causalmap.app/bookmarks-reports/), a dedicated [statistics panel](https://garden.causalmap.app/pivot-panel/), and [logs of all edits](https://garden.causalmap.app/logs-panel/). The AI version adds [Code Like Me](https://garden.causalmap.app/ai-coding-mapcat/), with MapCat on Claude Opus.
 
-**Team** (from £78/month per seat): Everything in Pro, plus [sharing between team members](https://garden.causalmap.app/sharing-and-permissions/), [live collaboration](https://garden.causalmap.app/live-collaboration/), [logs of all edits](https://garden.causalmap.app/logs-panel/), and [AI Answers](https://garden.causalmap.app/answers-panel/). [Contact us](mailto:hello@causalmap.app) for team discounts.
+**Team** (from £78/month per seat): Everything in Pro, plus [sharing between team members](https://garden.causalmap.app/sharing-and-permissions/), [live collaboration](https://garden.causalmap.app/live-collaboration/), and [AI Answers](https://garden.causalmap.app/answers-panel/). [Contact us](mailto:hello@causalmap.app) for team discounts.
 
 ## Features by tier
 
@@ -42,9 +42,9 @@ Choose your subscription directly from the Account tab in the app: [app.causalma
 | [Bookmarks and reports](https://garden.causalmap.app/bookmarks-reports/) |  |  | Yes | Yes |
 | [Statistics panel](https://garden.causalmap.app/pivot-panel/) |  |  | Yes | Yes |
 | [Code Like Me](https://garden.causalmap.app/ai-coding-mapcat/), with MapCat on Claude Opus (AI version) |  |  | Yes | Yes |
+| [Action logs](https://garden.causalmap.app/logs-panel/) |  |  | Yes | Yes |
 | [Team sharing](https://garden.causalmap.app/sharing-and-permissions/) |  |  |  | Yes |
 | [AI Answers](https://garden.causalmap.app/answers-panel/) |  |  |  | Yes |
-| [Action logs](https://garden.causalmap.app/logs-panel/) |  |  |  | Yes |
 | [Live collaboration](https://garden.causalmap.app/live-collaboration/) |  |  |  | Yes |
 | 4 x 30-min live support sessions/year |  |  |  | Yes |
 
