@@ -73,7 +73,7 @@ AI credits available each month, by plan:
 |--|------|------|------|------|------|
 | Credits per month | 100 | 100 | 1,000 | 2,000 | 4,000 |
 
-A credit is worth half a US cent of AI usage, so the free 100 credits are roughly 50 cents of usage and the Team with AI allowance is roughly US$20. As a rough guide, one AI coding pass over 30 pages of text costs about 15 to 20 credits with our default model. The cost varies with the model, the length of your codebook and the number of passes, so treat that as an estimate. The allowance refills at the start of each calendar month (UTC), and unused credits do not carry over. A paid plan replaces the Free allowance rather than adding to it.
+A credit is worth half a US cent of AI usage, so the free 100 credits are roughly 50 cents of usage and the Team with AI allowance is roughly US$20. As a rough guide, 1,000 credits code about 750 A4 pages of text in one pass with a smaller model such as Gemini Flash, or about 250 pages with a larger one such as Claude Sonnet. Further passes, such as recoding, use more credits, and the cost varies with the model and the length of your codebook, so treat these as cautious estimates. The allowance refills at the start of each calendar month (UTC), and unused credits do not carry over. A paid plan replaces the Free allowance rather than adding to it.
 
 ## Discounts
 
