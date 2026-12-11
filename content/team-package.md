@@ -1,11 +1,11 @@
 ---
 title: Team package
 path: /team-package
-description: 'From zero to hero: Three months in which we train your team in Causal Map and help you through a real or pilot project of your own, with a Causal Map Team seat with AI for each person. Up to 3 people, £900 + VAT; up to 20 people, £1,800 + VAT.'
+description: 'From zero to hero: Three months in which we train your team in Causal Map and help you through a real or pilot project of your own, with a top-tier Causal Map Team plan, with AI, for each person. Up to 3 people, £900 + VAT; up to 20 people, £1,800 + VAT.'
 sections:
   - type: hero-light
     headline: Training and support for teams
-    subhead: 'From zero to hero: Three months in which we <span class="hl hl-yellow">train your team in Causal Map</span> and help you through a real or pilot project of your own. Each team member gets a top-rung Causal Map Team account, with AI use, for the whole time.'
+    subhead: 'From zero to hero: Three months in which we <span class="hl hl-yellow">train your team in Causal Map</span> and help you through a real or pilot project of your own. Each team member gets a top-tier Causal Map Team plan, with AI, for the whole time.'
   - type: features
     heading: What the package includes
     columns:
@@ -17,7 +17,7 @@ sections:
         text: Bring one or more real or pilot projects. We'll answer your questions by email while you code and analyse. You can also have <span class="hl hl-green">up to three follow-up calls</span> of up to 30 minutes each during the three months.
       - title: Causal Map and Rubicon
         icon: fa-solid fa-diagram-project
-        text: Each person has a Causal Map [Team](/pricing) top-tier account with AI for the three months. The seat includes sharing between team members, live collaboration, AI Answers and the same monthly AI credits as a Team plan with AI. We also help you with [Rubicon](https://rubicon.causalmap.app), our free, open-source plugin for Claude. Evaluators use it to answer their questions from a folder of their own documents.
+        text: Each person has a top-tier Causal Map [Team plan](/pricing) with AI for the three months. It includes sharing between team members, live collaboration, AI Answers and the monthly AI credits of a Team plan with AI (4,000 credits a month, [explained on the pricing page](/pricing)). We also help you with [Rubicon](https://rubicon.causalmap.app), our free, open-source plugin for Claude. Evaluators use it to answer their questions from a folder of their own documents.
   - type: prose
   - type: cta-banner
     text: Interested in the team package?
@@ -39,7 +39,7 @@ Each price covers the whole team for three months.
 | Length | 3 months | 3 months |
 | Price | £900 + VAT | £1,800 + VAT |
 
-Both include the same training and support; the only difference is the number of seats. You send us the names. We set up the seats.
+Both include the same training and support; the only difference is the number of people. You send us the names. We set up the Team plans.
 
 ## Discounts
 

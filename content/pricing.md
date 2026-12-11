@@ -67,6 +67,14 @@ Every plan, including Free, comes with a monthly allowance of AI credits, so any
 
 Free gives you a starter allowance at no cost. Each paid plan comes in two versions: a standard version, which keeps that same allowance, and an AI version, which gives <span class="hl hl-pink">substantially more credits</span> each month (see the "with AI" prices above). Choose the version you want when you subscribe from the Account tab in the app. No separate checkout needed.
 
+AI credits available each month, by plan:
+
+|  | Free | Private, Pro or Team (standard) | Private with AI | Pro with AI | Team with AI |
+|--|------|------|------|------|------|
+| Credits per month | 100 | 100 | 1,000 | 2,000 | 4,000 |
+
+A credit is worth half a US cent of AI usage, so the free 100 credits are roughly 50 cents of usage and the Team with AI allowance is roughly US$20. As a rough guide, one AI coding pass over 30 pages of text costs about 15 to 20 credits with our default model. The cost varies with the model, the length of your codebook and the number of passes, so treat that as an estimate. The allowance refills at the start of each calendar month (UTC), and unused credits do not carry over. A paid plan replaces the Free allowance rather than adding to it.
+
 ## Discounts
 
 Discounts may be available for students and researchers, for organisations in lower-income countries, and for bulk or educational purchases. [Ask us about discounts](mailto:hello@causalmap.app).
