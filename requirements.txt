@@ -1,1 +1,1 @@
-sitegen @ git+https://github.com/stevepowell99/sitegen@v0.1.3
+sitegen @ git+https://github.com/stevepowell99/sitegen@v0.1.4
