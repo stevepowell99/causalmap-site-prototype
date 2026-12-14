@@ -46,7 +46,6 @@ Choose your subscription directly from the Account tab in the app: [app.causalma
 | [Code Like Me](https://garden.causalmap.app/ai-coding-mapcat/), with MapCat on Claude Opus (AI version) |  |  | Yes | Yes |
 | [Action logs](https://garden.causalmap.app/logs-panel/) |  |  | Yes | Yes |
 | [Team sharing](https://garden.causalmap.app/sharing-and-permissions/) |  |  |  | Yes |
-| [AI Answers](https://garden.causalmap.app/answers-panel/) |  |  |  | Yes |
 | [Live collaboration](https://garden.causalmap.app/live-collaboration/) |  |  |  | Yes |
 | 4 x 30-min live support sessions/year |  |  |  | Yes |
 
