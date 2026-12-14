@@ -24,7 +24,7 @@ sections:
       - title: Bookmarks
         icon: fa-solid fa-bookmark
         help_anchor: navbar-bookmark
-        text: Save any view as a <span class="hl hl-pink hl-reveal">URL bookmark</span>. The same URL always returns to the same map or table.
+        text: Save any view as a <span class="hl hl-pink hl-reveal">URL bookmark</span>. The same URL always returns to the same map or table. <em>Saving bookmarks needs a Private plan or above; opening them is free.</em>
   - type: features
     heading: Projects and sources
     columns:
@@ -124,7 +124,7 @@ sections:
       - title: Semantic clustering
         icon: fa-solid fa-circle-nodes
         help_anchor: soft-recode-plus
-        text: Cluster similar labels with <span class="hl hl-pink hl-reveal">embeddings</span>. Soft Recode Plus, Auto Recode, Optimized Cluster and Tribes give different angles.
+        text: Cluster similar labels with <span class="hl hl-pink hl-reveal">embeddings</span>. Soft Recode Plus, Auto Recode, Optimized Cluster and Tribes give different angles. <em>Uses AI credits; Tribes needs a Pro plan or above.</em>
   - type: features
     heading: Maps, tables and charts
     columns:
@@ -151,18 +151,18 @@ sections:
       - title: Pivot tables and heatmaps
         icon: fa-solid fa-table-cells
         help_anchor: pivot-panel
-        text: Drag and drop to <span class="hl hl-pink hl-reveal">cross-tabulate</span> any link or factor field. Heatmaps, charts, significance testing, export.
+        text: Drag and drop to <span class="hl hl-pink hl-reveal">cross-tabulate</span> any link or factor field. Heatmaps, charts, significance testing, export. <em>Pro plan or above.</em>
   - type: features
     heading: Reports, sharing and collaboration
     columns:
       - title: Reports from bookmarks
         icon: fa-solid fa-file-lines
         help_anchor: report-builder
-        text: Bundle bookmarked maps and tables into a <span class="hl hl-yellow hl-reveal">multi-page report</span>. Every finding links back to the source text.
+        text: Bundle bookmarked maps and tables into a <span class="hl hl-yellow hl-reveal">multi-page report</span>. Every finding links back to the source text. <em>Pro plan or above.</em>
       - title: AI answers
         icon: fa-solid fa-comment-dots
         help_anchor: answers-panel
-        text: Ask plain-language questions of your project. <span class="hl hl-green hl-reveal">Answers grounded</span> in your sources, links and factors. <em>Requires Team subscription.</em>
+        text: Ask plain-language questions of your project. <span class="hl hl-green hl-reveal">Answers grounded</span> in your sources, links and factors. <em>Team plan or above.</em>
       - title: From Claude or ChatGPT
         icon: fa-solid fa-plug
         help_anchor: mcp-server
@@ -170,15 +170,15 @@ sections:
       - title: Share projects
         icon: fa-solid fa-share-nodes
         help_anchor: sharing-and-permissions
-        text: Invite collaborators by email with <span class="hl hl-pink hl-reveal">view or edit</span> permissions. Public projects viewable by anyone logged in.
+        text: Invite collaborators by email with <span class="hl hl-pink hl-reveal">view or edit</span> permissions. Public projects viewable by anyone logged in. <em>Inviting collaborators needs a Team plan or above.</em>
       - title: Real-time collaboration
         icon: fa-solid fa-tower-broadcast
         help_anchor: live-collaboration
-        text: <span class="hl hl-yellow hl-reveal">Live updates</span> when teammates add or edit links. Useful for workshops and demonstrations. <em>Requires Team subscription.</em>
+        text: <span class="hl hl-yellow hl-reveal">Live updates</span> when teammates add or edit links. Useful for workshops and demonstrations. <em>Team plan or above.</em>
       - title: Versioning
         icon: fa-solid fa-clock-rotate-left
         help_anchor: versioning
-        text: <span class="hl hl-green hl-reveal">Restore any earlier state</span> of a project. Roll back accidental bulk edits.
+        text: <span class="hl hl-green hl-reveal">Restore any earlier state</span> of a project. Roll back accidental bulk edits. <em>Pro plan or above.</em>
       - title: Two-factor authentication
         icon: fa-solid fa-shield-halved
         help_anchor: account-panel

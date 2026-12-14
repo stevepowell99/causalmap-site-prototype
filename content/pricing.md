@@ -42,6 +42,7 @@ Choose your subscription directly from the Account tab in the app: [app.causalma
 | [Save bookmarks](https://garden.causalmap.app/bookmarks-reports/) |  | Yes | Yes | Yes |
 | [Decks and reports from bookmarks](https://garden.causalmap.app/bookmarks-reports/#report-builder) |  |  | Yes | Yes |
 | [Statistics panel](https://garden.causalmap.app/pivot-panel/) |  |  | Yes | Yes |
+| [Tribes filter](https://garden.causalmap.app/tribes-filter/) |  |  | Yes | Yes |
 | [Code Like Me](https://garden.causalmap.app/ai-coding-mapcat/), with MapCat on Claude Opus (AI version) |  |  | Yes | Yes |
 | [Action logs](https://garden.causalmap.app/logs-panel/) |  |  | Yes | Yes |
 | [Team sharing](https://garden.causalmap.app/sharing-and-permissions/) |  |  |  | Yes |
