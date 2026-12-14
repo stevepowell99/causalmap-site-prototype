@@ -20,9 +20,9 @@ Choose your subscription directly from the Account tab in the app: [app.causalma
 
 **Free:** Everything you need to get started. Unlimited projects and coding. Your projects are public.
 
-**Private** (from £18/month): Keep your projects private. Email support.
+**Private** (from £18/month): Keep your projects private. Save [bookmarks](https://garden.causalmap.app/bookmarks-reports/) of your maps and tables. Email support.
 
-**Pro** (from £38/month): Everything in Private, plus [versioning](https://garden.causalmap.app/versioning/), [bookmarks and reports](https://garden.causalmap.app/bookmarks-reports/), a dedicated [statistics panel](https://garden.causalmap.app/pivot-panel/), and [logs of all edits](https://garden.causalmap.app/logs-panel/). The AI version adds [Code Like Me](https://garden.causalmap.app/ai-coding-mapcat/), with MapCat on Claude Opus.
+**Pro** (from £38/month): Everything in Private, plus [versioning](https://garden.causalmap.app/versioning/), [decks and reports from your bookmarks](https://garden.causalmap.app/bookmarks-reports/#report-builder), a dedicated [statistics panel](https://garden.causalmap.app/pivot-panel/), and [logs of all edits](https://garden.causalmap.app/logs-panel/). The AI version adds [Code Like Me](https://garden.causalmap.app/ai-coding-mapcat/), with MapCat on Claude Opus.
 
 **Team** (from £78/month per seat): Everything in Pro, plus [sharing between team members](https://garden.causalmap.app/sharing-and-permissions/), [live collaboration](https://garden.causalmap.app/live-collaboration/), and [AI Answers](https://garden.causalmap.app/answers-panel/). [Contact us](mailto:hello@causalmap.app) for team discounts.
 
@@ -39,7 +39,8 @@ Choose your subscription directly from the Account tab in the app: [app.causalma
 | Email support |  | Yes | Yes | Yes |
 | Private projects |  | Yes | Yes | Yes |
 | [Versioning](https://garden.causalmap.app/versioning/) |  |  | Yes | Yes |
-| [Bookmarks and reports](https://garden.causalmap.app/bookmarks-reports/) |  |  | Yes | Yes |
+| [Save bookmarks](https://garden.causalmap.app/bookmarks-reports/) |  | Yes | Yes | Yes |
+| [Decks and reports from bookmarks](https://garden.causalmap.app/bookmarks-reports/#report-builder) |  |  | Yes | Yes |
 | [Statistics panel](https://garden.causalmap.app/pivot-panel/) |  |  | Yes | Yes |
 | [Code Like Me](https://garden.causalmap.app/ai-coding-mapcat/), with MapCat on Claude Opus (AI version) |  |  | Yes | Yes |
 | [Action logs](https://garden.causalmap.app/logs-panel/) |  |  | Yes | Yes |
