@@ -43,7 +43,7 @@ Both include the same training and support; the only difference is the number of
 
 ## Discounts
 
-- **10% off** for teams led by a graduate of the QuIP Lead Evaluator course run by [Bath SDR](https://bathsdr.org/).
+- **10% off** for teams led by a graduate of the QuIP Lead Evaluator course run by [Bath SDR](https://bathsdr.org/training/).
 - **Teams in the Global South:** please [get in touch](/contact) about discounts.
 
 ## After the three months
