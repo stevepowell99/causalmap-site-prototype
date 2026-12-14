@@ -24,7 +24,7 @@ Choose your subscription directly from the Account tab in the app: [app.causalma
 
 **Pro** (from £38/month): Everything in Private, plus [versioning](https://garden.causalmap.app/versioning/), [decks and reports from your bookmarks](https://garden.causalmap.app/bookmarks-reports/#report-builder), a dedicated [statistics panel](https://garden.causalmap.app/pivot-panel/), and [logs of all edits](https://garden.causalmap.app/logs-panel/). The AI version adds [Code Like Me](https://garden.causalmap.app/ai-coding-mapcat/), with MapCat on Claude Opus.
 
-**Team** (from £78/month per seat): Everything in Pro, plus [sharing between team members](https://garden.causalmap.app/sharing-and-permissions/), [live collaboration](https://garden.causalmap.app/live-collaboration/), and [AI Answers](https://garden.causalmap.app/answers-panel/). [Contact us](mailto:hello@causalmap.app) for team discounts.
+**Team** (from £78/month per seat): Everything in Pro, plus [sharing between team members](https://garden.causalmap.app/sharing-and-permissions/) and [live collaboration](https://garden.causalmap.app/live-collaboration/). [Contact us](mailto:hello@causalmap.app) for team discounts.
 
 ## Features by tier
 
@@ -64,7 +64,7 @@ If you expect to use Causal Map for more than eight months in a year, the annual
 
 ## AI features and credits
 
-Every plan, including Free, comes with a monthly allowance of AI credits, so anyone who switches AI on in Account settings can use [Simple AI Coding](https://garden.causalmap.app/simple-ai/), [Vignettes](https://garden.causalmap.app/howto-vignettes/) and [Soft Recode](https://garden.causalmap.app/filter-link-tab/#soft-recode-plus), and on Team plans [AI Answers](https://garden.causalmap.app/answers-panel/). You spend credits only when you run an AI feature, and the allowance refills each month.
+Every plan, including Free, comes with a monthly allowance of AI credits, so anyone who switches AI on in Account settings can use [Simple AI Coding](https://garden.causalmap.app/simple-ai/), [Vignettes](https://garden.causalmap.app/howto-vignettes/) and [Soft Recode](https://garden.causalmap.app/filter-link-tab/#soft-recode-plus). You spend credits only when you run an AI feature, and the allowance refills each month.
 
 Free gives you a starter allowance at no cost. Each paid plan comes in two versions: a standard version, which keeps that same allowance, and an AI version, which gives <span class="hl hl-pink">substantially more credits</span> each month (see the "with AI" prices above). Choose the version you want when you subscribe from the Account tab in the app. No separate checkout needed.
 
