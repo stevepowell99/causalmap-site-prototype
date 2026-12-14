@@ -159,10 +159,6 @@ sections:
         icon: fa-solid fa-file-lines
         help_anchor: report-builder
         text: Bundle bookmarked maps and tables into a <span class="hl hl-yellow hl-reveal">multi-page report</span>. Every finding links back to the source text. <em>Pro plan or above.</em>
-      - title: AI answers
-        icon: fa-solid fa-comment-dots
-        help_anchor: answers-panel
-        text: Ask plain-language questions of your project. <span class="hl hl-green hl-reveal">Answers grounded</span> in your sources, links and factors. <em>Team plan or above.</em>
       - title: From Claude or ChatGPT
         icon: fa-solid fa-plug
         help_anchor: mcp-server
