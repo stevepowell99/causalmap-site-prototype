@@ -38,8 +38,8 @@ Choose your subscription directly from the Account tab in the app: [app.causalma
 | [Read your projects from Claude, ChatGPT and other AI chat apps](https://garden.causalmap.app/mcp-server/) | Yes | Yes | Yes | Yes |
 | Email support |  | Yes | Yes | Yes |
 | Private projects |  | Yes | Yes | Yes |
-| [Versioning](https://garden.causalmap.app/versioning/) |  |  | Yes | Yes |
 | [Save bookmarks](https://garden.causalmap.app/bookmarks-reports/) |  | Yes | Yes | Yes |
+| [Versioning](https://garden.causalmap.app/versioning/) |  |  | Yes | Yes |
 | [Decks and reports from bookmarks](https://garden.causalmap.app/bookmarks-reports/#report-builder) |  |  | Yes | Yes |
 | [Statistics panel](https://garden.causalmap.app/pivot-panel/) |  |  | Yes | Yes |
 | [Tribes filter](https://garden.causalmap.app/tribes-filter/) |  |  | Yes | Yes |
