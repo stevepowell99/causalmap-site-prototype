@@ -37,7 +37,7 @@ Themes may swap between dates.
 | 28 January | <span class="qualia-badge">Qualia</span> **QualiaInterviews**: your first interview. The Interview Advisor drafts your instructions, you try them in the Test Panel, then share the link |
 | 4 February | <span class="cm-badge">Causal Map</span> MapCat: asking questions of a project in a chat |
 | 11 February | <span class="cm-badge">Causal Map</span> The Animate filter: playing a map frame by frame, one year, stage or survey wave at a time |
-| 18 February | <span class="cm-badge">Causal Map</span> Causal Map for Zotero: causal maps from the literature |
+| 18 February | <span class="cm-badge">Causal Map</span> **Rubicon**: checkable AI for evaluators. Getting Claude to follow an explicit evaluation method, from the question to a report anyone can check |
 | 25 February | <span class="qualia-badge">Qualia</span> **QualiaInterviews**: piloting an interview with the Auto-respondent, a simulated respondent whose personality you describe |
 | 4 March | <span class="cm-badge">Causal Map</span> Causal Map inside Claude, ChatGPT and other AI apps, through our MCP server |
 | 11 March | <span class="cm-badge">Causal Map</span> The Soft Recode Plus filter: grouping messy factor labels under names you choose |
