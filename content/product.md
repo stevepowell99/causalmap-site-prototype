@@ -6,6 +6,8 @@ nav_label: Product
 nav_children:
   - label: Causal Map app
     path: /product
+  - label: Team plan
+    path: /team
   - label: Consultancy
     path: /consultancy
   - label: AI for research & evaluation

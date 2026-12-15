@@ -17,7 +17,7 @@ sections:
         text: Bring one or more real or pilot projects. We'll answer your questions by email while you code and analyse. You can also have <span class="hl hl-green">up to three follow-up calls</span> of up to 30 minutes each during the three months.
       - title: Causal Map and Rubicon
         icon: fa-solid fa-diagram-project
-        text: Each person has a top-tier Causal Map [Team plan](/pricing) with AI for the three months. It includes editing shared projects together, live collaboration and the monthly AI credits of a Team plan with AI (4,000 credits a month, [explained on the pricing page](/pricing)). We also help you with [Rubicon](https://rubicon.causalmap.app), our free, open-source plugin for Claude. Evaluators use it to answer their questions from a folder of their own documents.
+        text: Each person has a top-tier Causal Map [Team plan](/team) with AI for the three months. It includes editing shared projects together, live collaboration and the monthly AI credits of a Team plan with AI (4,000 credits a month, [explained on the pricing page](/pricing)). We also help you with [Rubicon](https://rubicon.causalmap.app), our free, open-source plugin for Claude. Evaluators use it to answer their questions from a folder of their own documents.
   - type: prose
   - type: cta-banner
     text: Interested in the team package?

@@ -246,7 +246,7 @@ def add_events_page(pages, cfg):
 # for a build before the app is deployed. A marker that cannot be filled stops the build, so a page never
 # goes out with a fact missing; Netlify then keeps the last good deploy.
 
-CM4_MARKER = re.compile(r"<!--\s*cm4:([A-Za-z0-9:-]+)\s*-->")
+CM4_MARKER = re.compile(r"<!--\s*cm4:([A-Za-z0-9:_,=-]+)\s*-->")
 
 
 def load_cm4_facts(cfg):
@@ -349,8 +349,42 @@ def _supabase_location(facts):
     return f"{facts['storage']['region']['label']}; Edge Functions run in the Supabase region nearest the user"
 
 
+def _lowest_plan(facts, feature):
+    """The lowest plan the app grants a feature from, AI version or not ('pro' for one only pro_ai has)."""
+    plans = facts["plans"]
+    for p in plans["plans"]:
+        if p in plans["features"].get(feature, []):
+            return p.removesuffix("_ai")
+    return None
+
+
+def _check_team_only_features(facts, listed):
+    """A page naming what Team adds must name exactly the features the app grants only from Team."""
+    team_only = {f for f in facts["plans"]["features"] if _lowest_plan(facts, f) == "team"}
+    named = {f for f in listed.split(",") if f}
+    if named != team_only:
+        raise SystemExit(f"cm4 facts: the page names Team features {sorted(named)}, but the app grants "
+                         f"{sorted(team_only)} only from Team; correct the page and its marker before building")
+    return ""
+
+
+def _check_ai_credits(facts, listed):
+    """Credit numbers typed on a page, checked against the app's: team_ai=4000,pro_ai=2000."""
+    per_month = facts["plans"]["ai_credits_per_month"]
+    for pair in listed.split(","):
+        plan, n = pair.split("=")
+        if per_month.get(plan) != int(n):
+            raise SystemExit(f"cm4 facts: the page says {plan} has {n} AI credits a month, "
+                             f"the app gives {per_month.get(plan)}; correct the page before building")
+    return ""
+
+
 def render_cm4_fact(key, facts):
     esc = html_lib.escape
+    if key.startswith("team-only-features:"):
+        return _check_team_only_features(facts, key.split(":", 1)[1])
+    if key.startswith("check-ai-credits:"):
+        return _check_ai_credits(facts, key.split(":", 1)[1])
     if key == "ai-region-table":
         return render_ai_region_table(facts)
     if key == "vertex-location":
@@ -467,6 +501,9 @@ CSS = {
 .qualia-badge { background: #0a9d78; }
 .prose-section tr:has(.qualia-badge) td { background: #e8f6f1; }
 .prose-section tr:has(.qualia-badge) td:first-child { box-shadow: inset 4px 0 0 #0a9d78; color: #0b7a5e; }
+
+/* ---- Screenshots of the app ---- */
+.prose-section img[src^="/assets/screenshots/"] { border: 1px solid var(--cm-border); box-shadow: 0 2px 12px rgba(0,0,0,0.08); }
 
 /* ---- Event post images ---- */
 .prose-section img { max-width: 100%; height: auto; border-radius: var(--radius); margin: 1.25rem 0; display: block; }
