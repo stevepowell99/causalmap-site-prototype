@@ -15,7 +15,7 @@ sections:
       - title: Live collaboration
         icon: fa-solid fa-tower-broadcast
         text: When a collaborator adds, edits or deletes links in the project you have open, the app tells you within seconds, and a window you are not using brings itself up to date. [Live collaboration](https://garden.causalmap.app/live-collaboration/)
-      - title: Several projects at once
+      - title: Manage several projects at once
         icon: fa-solid fa-layer-group
         text: Select projects in the Projects table and change who has access, public or private, AI region, owner or codebook for all of them in one go, then read their changes together. [Team actions](https://garden.causalmap.app/projects-panel/#projects-panel-team-actions)
       - title: A copy for each trainee
@@ -48,17 +48,17 @@ One table for all the projects you select: a row for each person and a column fo
 
 ![The Share dialog for three projects: a row for each person, a column for each project, and in each cell None, Viewer or Editor](/assets/screenshots/team-share.png)
 
+### Manage several projects at once
+
+The Projects table shows who each project is shared with, its AI region and the size of its codebook. Select projects and use the buttons after **Team:** to change them together.
+
+![The Projects table with three projects selected, the Team buttons above it, and columns for coded links, sharing, AI region and codebook size](/assets/screenshots/team-projects-table.png)
+
 ### A copy for each trainee
 
 Paste the trainees' addresses. Before anything is copied, the dialog shows who will get a copy and, for anyone who will not, the reason: each person needs a Causal Map account, and a private copy can go only to someone with a paid plan of their own.
 
 ![The Clone dialog with five addresses pasted: three will get a copy, one does not have the paid plan a private copy needs, and one does not have an account yet](/assets/screenshots/team-clone.png)
-
-### Several projects at once
-
-The Projects table shows who each project is shared with, its AI region and the size of its codebook. Select projects and use the buttons after **Team:** to change them together.
-
-![The Projects table with three projects selected, the Team buttons above it, and columns for coded links, sharing, AI region and codebook size](/assets/screenshots/team-projects-table.png)
 
 <!-- cm4:team-only-features:team_sharing,live_collaboration,multi_project_actions -->
 <!-- cm4:check-ai-credits:team_ai=4000,pro_ai=2000 -->
