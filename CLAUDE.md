@@ -21,7 +21,7 @@ Ledger: `_role.md`.
 
 ## Unlinked pages
 
-- `content/team-package.md` (`/team-package`) is live, but no menu or other page links to it (Steve, 10 December 2026). Keep it that way until he says otherwise.
+- `content/team-package.md` (`/team-package`) is live, and the only link to it is in the live support card on the Team page, `content/team.md` (Steve, 15 December 2026). No menu or other page links to it (Steve, 10 December 2026). Keep it that way until he says otherwise.
 
 ## Compliance and product claims
 

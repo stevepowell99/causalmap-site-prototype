@@ -50,7 +50,7 @@ Choose your subscription directly from the Account tab in the app: [app.causalma
 | [Live collaboration](https://garden.causalmap.app/live-collaboration/) |  |  |  | Yes |
 | [Changing several projects at once](https://garden.causalmap.app/projects-panel/#projects-panel-team-actions) |  |  |  | Yes |
 | Two-factor authentication required for everyone on your team, on request |  |  |  | Yes |
-| 4 x 30-min live support sessions/year |  |  |  | Yes |
+| 4 x 30-min live support sessions/year, on annual subscriptions |  |  |  | Yes |
 
 ## Subscription prices
 
@@ -87,6 +87,6 @@ Discounts may be available for students and researchers, for organisations in lo
 
 Any user, including free users, can view (but not edit) any project that is public or shared with them by its creator. Free users' projects are all public.
 
-Live support sessions are only available for Team subscriptions. Other users can use [The Guide](https://garden.causalmap.app/) and [tutorial videos](https://youtube.com/playlist?list=PLSCKdSxlLlfGfcab5njcT57xzU0hOURc-&si=jX6S7fu43kBzHnRc).
+Live support sessions are only available for annual Team subscriptions. Other users can use [The Guide](https://garden.causalmap.app/) and [tutorial videos](https://youtube.com/playlist?list=PLSCKdSxlLlfGfcab5njcT57xzU0hOURc-&si=jX6S7fu43kBzHnRc).
 
 To pause or cancel your subscription, email [hello@causalmap.app](mailto:hello@causalmap.app) or [gabriele@causalmap.app](mailto:gabriele@causalmap.app).

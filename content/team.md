@@ -30,9 +30,9 @@ sections:
       - title: Two-factor authentication for everyone
         icon: fa-solid fa-shield-halved
         text: On request, we require two-factor authentication for every account on your subscription.
-      - title: Live support
+      - title: Live support on annual subscriptions
         icon: fa-solid fa-headset
-        text: Four 30-minute live support sessions a year, for the whole team.
+        text: Annual subscriptions include four 30-minute live support sessions a year, for the whole team. New to Causal Map? Our [Team package](/team-package) is three months of training and support on a project of your own, with a Team plan for each person.
   - type: prose
   - type: cta-banner
     text: Questions about the Team plan, or a discount for a larger team?
