@@ -24,13 +24,14 @@ Choose your subscription directly from the Account tab in the app: [app.causalma
 
 **Pro** (from £38/month): Everything in Private, plus [versioning](https://garden.causalmap.app/versioning/), [decks and reports from your bookmarks](https://garden.causalmap.app/bookmarks-reports/#report-builder), a dedicated [statistics panel](https://garden.causalmap.app/pivot-panel/), and [logs of all edits](https://garden.causalmap.app/logs-panel/). The AI version adds [Code Like Me](https://garden.causalmap.app/ai-coding-mapcat/), with MapCat on Claude Opus.
 
-**Team** (from £78/month per seat): Everything in Pro, plus [sharing between team members](https://garden.causalmap.app/sharing-and-permissions/), [live collaboration](https://garden.causalmap.app/live-collaboration/), and two-factor authentication required for everyone on your team, on request; the Guide lists [everything Team adds](https://garden.causalmap.app/team-plan/). [Contact us](mailto:hello@causalmap.app) for team discounts.
+**Team** (from £78/month per seat): Everything in Pro, plus [editing shared projects together](https://garden.causalmap.app/sharing-and-permissions/), with a seat for each person editing, [live collaboration](https://garden.causalmap.app/live-collaboration/), and two-factor authentication required for everyone on your team, on request; the Guide lists [everything Team adds](https://garden.causalmap.app/team-plan/). [Contact us](mailto:hello@causalmap.app) for team discounts.
 
 ## Features by tier
 
 |  | Free | Private | Pro | Team |
 |--|------|---------|-----|------|
 | View and analyse projects | Yes | Yes | Yes | Yes |
+| [Share projects for others to view](https://garden.causalmap.app/sharing-and-permissions/) | Yes | Yes | Yes | Yes |
 | Projects you can edit | Unlimited | Unlimited | Unlimited | Unlimited |
 | Links per project | Unlimited | Unlimited | Unlimited | Unlimited |
 | Online guides and tutorials | Yes | Yes | Yes | Yes |
@@ -45,7 +46,7 @@ Choose your subscription directly from the Account tab in the app: [app.causalma
 | [Tribes filter](https://garden.causalmap.app/tribes-filter/) |  |  | Yes | Yes |
 | [Code Like Me](https://garden.causalmap.app/ai-coding-mapcat/), with MapCat on Claude Opus (AI version) |  |  | Yes | Yes |
 | [Action logs](https://garden.causalmap.app/logs-panel/) |  |  | Yes | Yes |
-| [Team sharing](https://garden.causalmap.app/sharing-and-permissions/) |  |  |  | Yes |
+| [Editing shared projects together](https://garden.causalmap.app/sharing-and-permissions/) |  |  |  | Yes |
 | [Live collaboration](https://garden.causalmap.app/live-collaboration/) |  |  |  | Yes |
 | Two-factor authentication required for everyone on your team, on request |  |  |  | Yes |
 | 4 x 30-min live support sessions/year |  |  |  | Yes |
