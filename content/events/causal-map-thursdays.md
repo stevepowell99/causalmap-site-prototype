@@ -28,7 +28,7 @@ Steve records each demonstration for our [YouTube channel](https://www.youtube.c
 
 ## Programme, January to March 2027
 
-Themes may swap between dates.
+Themes may swap between dates. Three sessions for evaluators run longer, as their times show.
 
 | Thursday | Theme |
 |---|---|
@@ -36,12 +36,12 @@ Themes may swap between dates.
 | 21 January | <span class="cm-badge">Causal Map</span> The Path Tracing filter: following the causes from one factor to another |
 | 28 January | <span class="qualia-badge">Qualia</span> **QualiaInterviews**: your first interview. The Interview Advisor drafts your instructions, you try them in the Test Panel, then share the link |
 | 4 February | <span class="cm-badge">Causal Map</span> MapCat: asking questions of a project in a chat |
-| 11 February | <span class="cm-badge">Causal Map</span> The Animate filter: playing a map frame by frame, one year, stage or survey wave at a time |
-| 18 February | <span class="cm-badge">Causal Map</span> **Rubicon**: checkable AI for evaluators. Getting Claude to follow an explicit evaluation method, from the question to a report anyone can check |
+| 11 February, 16:00 to 17:00 | <span class="cm-badge">Causal Map</span> **Causal mapping from scratch**: analysing qualitative data with Causal Map 4, a starter session for evaluators |
+| 18 February, 16:00 to 17:15 | <span class="cm-badge">Causal Map</span> **Rubicon**: can evaluation tools keep ahead of the LLMs? Getting Claude to follow an explicit evaluation method, from the question to a report anyone can check |
 | 25 February | <span class="qualia-badge">Qualia</span> **QualiaInterviews**: piloting an interview with the Auto-respondent, a simulated respondent whose personality you describe |
 | 4 March | <span class="cm-badge">Causal Map</span> Causal Map inside Claude, ChatGPT and other AI apps, through our MCP server |
 | 11 March | <span class="cm-badge">Causal Map</span> The Soft Recode Plus filter: grouping messy factor labels under names you choose |
 | 18 March | <span class="cm-badge">Causal Map</span> Vignettes: a written summary of the whole map, or of one typical source |
-| 25 March | <span class="qualia-badge">Qualia</span> **Qualia Workshops**: an interview by Qualia, with everyone in their own booth at once |
+| 25 March, 16:00 to 17:00 | <span class="qualia-badge">Qualia</span> **AI-led interviews for evaluators**: design, quality and ethics, with QualiaInterviews on screen |
 
 To get started before then, see [Learning causal mapping: where to start](https://garden.causalmap.app/learn/) and [Learning QualiaInterviews: where to start](https://garden.causalmap.app/learn-qualia/).
