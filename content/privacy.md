@@ -95,10 +95,15 @@ We use the following sub-processors to operate Causal Map. They may handle perso
 
 Qualia Workshops is our app for workshops, in which people join from their own devices with a code. Someone taking part gives a name of their choosing and does not need an account; the person running the workshop signs in with Google or with a link sent by email. What people write and add in a workshop, and the files uploaded to it, are stored and processed in the EU. Someone taking part can delete a message they wrote, and whoever owns a workshop can delete the whole workshop, with its uploaded files.
 
+<!-- The Speech-to-Text row is read from qsocial's supabase/functions/qualia/transcribe.ts (18 December 2026): Chirp 3 at
+     eu-speech.googleapis.com, the recording sent once and kept by neither the function nor the database, whose ledger
+     holds its size and language only. -->
+
 | Service | Purpose | Location | Retention |
 |---|---|---|---|
 | Supabase | Auth, Postgres, Storage, Realtime, Edge Functions | AWS eu-central-1 (Frankfurt) | Held until the workshop's owner deletes it, or on request |
 | Google Vertex AI | AI inference (Gemini) | EU multi-region | Google Cloud terms for Vertex AI |
+| Google Cloud Speech-to-Text | Writing down what someone says into the chat, when they choose to speak rather than type (Chirp 3) | EU multi-region | Not stored by us; Google Cloud terms for Speech-to-Text |
 | Google Workspace | Sending sign-in links by email | Google infrastructure | Google Workspace terms |
 | Netlify | Static webapp hosting | Netlify infrastructure | Static assets only |
 | GoatCounter | Counts of page visits | GoatCounter infrastructure | GoatCounter policy |
