@@ -166,7 +166,7 @@ sections:
       - title: Share projects
         icon: fa-solid fa-share-nodes
         help_anchor: sharing-and-permissions
-        text: Invite collaborators by email with <span class="hl hl-pink hl-reveal">view or edit</span> permissions. Public projects viewable by anyone logged in. <em>Inviting collaborators needs a Team plan or above.</em>
+        text: Invite collaborators by email with <span class="hl hl-pink hl-reveal">view or edit</span> permissions. Public projects viewable by anyone logged in. <em>Inviting viewers is free on every plan; inviting editors needs a Team plan or above.</em>
       - title: Real-time collaboration
         icon: fa-solid fa-tower-broadcast
         help_anchor: live-collaboration

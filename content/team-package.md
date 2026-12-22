@@ -1,13 +1,13 @@
 ---
-title: Team package
+title: Onboarding for teams
 path: /team-package
 description: 'From zero to hero: Three months in which we train your team in Causal Map and help you through a real or pilot project of your own, with a top-tier Causal Map Team plan, with AI, for each person. Up to 3 people, £900 + VAT; up to 20 people, £1,800 + VAT.'
 sections:
   - type: hero-light
-    headline: Training and support for teams
+    headline: Onboarding for teams
     subhead: 'From zero to hero: Three months in which we <span class="hl hl-yellow">train your team in Causal Map</span> and help you through a real or pilot project of your own. Each team member gets a top-tier Causal Map Team plan, with AI, for the whole time.'
   - type: features
-    heading: What the package includes
+    heading: What it includes
     columns:
       - title: Training based on what your team needs
         icon: fa-solid fa-chalkboard-user
@@ -20,7 +20,7 @@ sections:
         text: Each person has a top-tier Causal Map [Team plan](/team) with AI for the three months. It includes editing shared projects together, live collaboration and the monthly AI credits of a Team plan with AI (4,000 credits a month, [explained on the pricing page](/pricing)). We also help you with [Rubicon](https://rubicon.causalmap.app), our free, open-source plugin for Claude. Evaluators use it to answer their questions from a folder of their own documents.
   - type: prose
   - type: cta-banner
-    text: Interested in the team package?
+    text: Interested in onboarding for your team?
     url: /contact
     button_text: Get in touch
 ---
@@ -52,4 +52,4 @@ You get a discount code for 20% off to continue your work in Causal Map. Valid o
 
 ## Booking
 
-To book, or to ask anything about the package, [email us](mailto:hello@causalmap.app) or [book a call with Steve](https://calendar.google.com/calendar/appointments/schedules/AcZssZ2t8RD0q1v0IA4ZmUmrYVvxDopyvEpzrSGMcqwD5M13pVAfdh5OOXefEiYJ_xrnrC5oNI2a4VOz). It helps us to know roughly how many people would join and what kind of project you have in mind.
+To book, or to ask anything about onboarding, [email us](mailto:hello@causalmap.app) or [book a call with Steve](https://calendar.google.com/calendar/appointments/schedules/AcZssZ2t8RD0q1v0IA4ZmUmrYVvxDopyvEpzrSGMcqwD5M13pVAfdh5OOXefEiYJ_xrnrC5oNI2a4VOz). It helps us to know roughly how many people would join and what kind of project you have in mind.
