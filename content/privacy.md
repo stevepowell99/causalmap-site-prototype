@@ -12,7 +12,7 @@ sections:
      The controller/processor wording was corrected on 26 August 2026 and now matches the
      master. See memory reference_controller_or_processor.
      The Causal Map app's AI cells (Supabase, Vertex AI and Cloud Functions locations, which AI
-     regions offer DashScope and OpenAI) are filled at build time from the app's
+     regions offer DashScope) are filled at build time from the app's
      webapp/public-facts.json in causal-map-extension (build.py, cm4: markers), never typed
      here or taken from a Qualia document. -->
 
@@ -81,7 +81,6 @@ We use the following sub-processors to operate Causal Map. They may handle perso
 | Google Vertex AI | AI inference (Gemini; Anthropic's Claude models on Vertex AI) | <!-- cm4:vertex-location --> | None; up to 24 h in-memory |
 | Google Cloud Functions | AI routing (`start_run`, `process_chunk`) | <!-- cm4:cloud-functions-location --> | None; audit logs only |
 | Dashscope (Alibaba) | Optional AI inference (Qwen), <!-- cm4:ai-regions-offering:Alibaba --> | Singapore or US | None (in-memory) |
-| OpenAI | Optional AI inference (GPT), <!-- cm4:ai-regions-offering:OpenAI --> | OpenAI infrastructure | OpenAI policy |
 | TensorX | AI coding with open-weights models (Qwen4): the default on Global projects, and on Europe projects only when the user chooses it | EU: Dublin (Digital Realty) and Helsinki (Verda); API traffic passes G-Core's network in the EU | None for prompts and outputs: not stored, logged or written to disk (DPA clause 2.2.3); usage metadata (such as token counts) kept up to 12 months |
 | Lyceum | AI inference for Rubicon, in testing (DeepSeek V4.1 Flash, GLM 5.3 Flash) | EU: Paris (Scaleway) and Finland (OVHcloud) | Prompts and outputs deleted after each request, except where needed for abuse detection or security; metadata (timestamps, token counts, model IDs) kept 30 days |
 | Railway | PDF text extraction | Railway infrastructure | None; files discarded |

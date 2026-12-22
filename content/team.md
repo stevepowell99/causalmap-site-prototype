@@ -11,7 +11,7 @@ sections:
     columns:
       - title: Edit shared projects together
         icon: fa-solid fa-user-pen
-        text: Make colleagues Editors of your projects, and edit the projects they share with you. Each person who edits holds a Team seat; sharing a project for others to view is free on every plan. [How sharing works](https://garden.causalmap.app/sharing-and-permissions/)
+        text: One Team seat is enough for a group. The person who owns the shared projects holds it and makes colleagues Editors. To edit a private project, each Editor also needs a Private plan or above. Sharing a project for others to view is free on every plan. [How sharing works](https://garden.causalmap.app/sharing-and-permissions/)
       - title: Live collaboration
         icon: fa-solid fa-tower-broadcast
         text: When a collaborator adds, edits or deletes links in the project you have open, the app tells you within seconds, and a window you are not using brings itself up to date. [Live collaboration](https://garden.causalmap.app/live-collaboration/)

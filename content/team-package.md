@@ -48,7 +48,7 @@ Both include the same training and support; the only difference is the number of
 
 ## After the three months
 
-You get a discount code for 20% off to continue your work in Causal Map. Valid on annual Team plans only. An annual [Team plan](/team) also includes four 30-minute live support sessions a year, for the whole team. Prices are on the [pricing page](/pricing).
+You get a discount code for 20% off to continue your work in Causal Map. Valid on annual Team plans only. To go on editing shared projects together, the person who owns them needs a Team plan, and colleagues who edit private projects need a Private plan or above of their own. An annual [Team plan](/team) also includes four 30-minute live support sessions a year, for the whole team. Prices are on the [pricing page](/pricing).
 
 ## Booking
 

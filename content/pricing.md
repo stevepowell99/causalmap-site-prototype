@@ -20,11 +20,11 @@ Choose your subscription directly from the Account tab in the app: [app.causalma
 
 **Free:** Everything you need to get started. Unlimited projects and coding. Your projects are public.
 
-**Private** (from £18/month): Keep your projects private. Save [bookmarks](https://garden.causalmap.app/bookmarks-reports/) of your maps and tables. Email support.
+**Private** (from £18/month): Keep your projects private, and edit private projects which someone with a Team plan has invited you to. Save [bookmarks](https://garden.causalmap.app/bookmarks-reports/) of your maps and tables. Email support.
 
 **Pro** (from £38/month): Everything in Private, plus [versioning](https://garden.causalmap.app/versioning/), [decks and reports from your bookmarks](https://garden.causalmap.app/bookmarks-reports/#report-builder), a dedicated [statistics panel](https://garden.causalmap.app/pivot-panel/), and [logs of all edits](https://garden.causalmap.app/logs-panel/). The AI version adds [Code Like Me](https://garden.causalmap.app/ai-coding-mapcat/), with MapCat on Claude Opus.
 
-**[Team](/team)** (from £78/month per seat): Everything in Pro, plus [editing shared projects together](https://garden.causalmap.app/sharing-and-permissions/), with a seat for each person editing, [live collaboration](https://garden.causalmap.app/live-collaboration/), and two-factor authentication required for everyone on your team, on request. See [everything Team adds](/team). [Contact us](mailto:hello@causalmap.app) for team discounts.
+**[Team](/team)** (from £78/month per seat): Everything in Pro, plus [editing shared projects together](https://garden.causalmap.app/sharing-and-permissions/) (one seat is enough for a group, held by the person who owns the shared projects), [live collaboration](https://garden.causalmap.app/live-collaboration/), and two-factor authentication required for everyone on your team, on request. See [everything Team adds](/team). [Contact us](mailto:hello@causalmap.app) for team discounts.
 
 ## Features by tier
 
@@ -46,7 +46,8 @@ Choose your subscription directly from the Account tab in the app: [app.causalma
 | [Tribes filter](https://garden.causalmap.app/tribes-filter/) |  |  | Yes | Yes |
 | [Code Like Me](https://garden.causalmap.app/ai-coding-mapcat/), with MapCat on Claude Opus (AI version) |  |  | Yes | Yes |
 | [Action logs](https://garden.causalmap.app/logs-panel/) |  |  | Yes | Yes |
-| [Editing shared projects together](https://garden.causalmap.app/sharing-and-permissions/) |  |  |  | Yes |
+| [Make other people Editors of your projects](https://garden.causalmap.app/sharing-and-permissions/) |  |  |  | Yes |
+| [Edit a private project as an invited Editor](https://garden.causalmap.app/sharing-and-permissions/) |  | Yes, if its owner has a Team plan | Yes, if its owner has a Team plan | Yes |
 | [Live collaboration](https://garden.causalmap.app/live-collaboration/) |  |  |  | Yes |
 | [Changing several projects at once](https://garden.causalmap.app/projects-panel/#projects-panel-team-actions) |  |  |  | Yes |
 | Two-factor authentication required for everyone on your team, on request |  |  |  | Yes |
@@ -85,7 +86,7 @@ Discounts may be available for students and researchers, for organisations in lo
 
 ## More about subscriptions
 
-Any user, including free users, can view (but not edit) any project that is public or shared with them by its creator. Free users' projects are all public.
+Any user, including free users, can view any project that is public or has been shared with them. To edit someone else's project, you need to be made an Editor of it. You also need either a Team plan of your own, or an owner with a Team plan and, if the project is private, a Private plan or above of your own. Tools such as versions and reports, and AI credits, follow your own plan in every project. Free users' projects are all public.
 
 Live support sessions are only available for annual Team subscriptions. Other users can use [The Guide](https://garden.causalmap.app/) and [tutorial videos](https://youtube.com/playlist?list=PLSCKdSxlLlfGfcab5njcT57xzU0hOURc-&si=jX6S7fu43kBzHnRc).
 
