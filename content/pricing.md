@@ -78,7 +78,7 @@ AI credits available each month, by plan:
 |--|------|------|------|------|------|
 | Credits per month | 100 | 100 | 1,000 | 2,000 | 4,000 |
 
-As a rough guide, 1,000 credits code about 500 A4 pages of text in one pass with a larger model such as Claude Sonnet. The allowance refills at the start of each calendar month (UTC), and unused credits do not carry over. A paid plan replaces the Free allowance rather than adding to it.
+As a rough guide, 1,000 credits code about 800 A4 pages of text in one pass with a larger model such as Claude Sonnet. The allowance refills at the start of each calendar month (UTC), and unused credits do not carry over. A paid plan replaces the Free allowance rather than adding to it.
 
 ## Discounts
 
